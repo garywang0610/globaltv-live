@@ -1,0 +1,408 @@
+#EXTM3U
+# 全球电视直播 自动测活更新: 2026-12-18 13:55 +0800  125 个频道
+#EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
+https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/mzt
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+ |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/tvbp
+#EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="hk_tvbnews" group-title="HK",互动新闻台
+http://50.7.38.210:8072/inews_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="hk_rthk31" group-title="HK",港台31 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/rthk31
+#EXTINF:-1 tvg-id="hk_rthk31" group-title="HK",港台31 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
+#EXTINF:-1 tvg-id="hk_rthk31" group-title="HK",港台31 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://fast.hidns.vip/163189/rthk31
+#EXTINF:-1 tvg-id="hk_rthk32" group-title="HK",港台32 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/rthk32
+#EXTINF:-1 tvg-id="hk_rthk32" group-title="HK",港台32 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+#EXTINF:-1 tvg-id="hk_rthk32" group-title="HK",港台32 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://fast.hidns.vip/163189/rthk32
+#EXTINF:-1 tvg-id="hk_rthk33" group-title="HK",港台33 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
+#EXTINF:-1 tvg-id="hk_rthk34" group-title="HK",港台34 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
+#EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+#EXTINF:-1 tvg-id="hk_hoy77" group-title="HK",HOY TV 77
+https://cdn5.163189.xyz/163189/hoy
+#EXTINF:-1 tvg-id="hk_hoy78" group-title="HK",HOY Infotainment |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/hoy78
+#EXTINF:-1 tvg-id="hk_hoy78" group-title="HK",HOY Infotainment |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://fast.hidns.vip/163189/hoy78
+#EXTINF:-1 tvg-id="hk_millennium" group-title="HK",千禧 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/tvbc
+#EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="hk_now" group-title="HK",NOW |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://fast.hidns.vip/163189/now
+#EXTINF:-1 tvg-id="hk_now" group-title="HK",NOW |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/now
+#EXTINF:-1 tvg-id="hk_phoenix_cn" group-title="HK",鳯凰衛視
+http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="hk_phoenix_cn" group-title="HK",鳯凰衛視
+http://sg.jjg.ccwu.cc/stream/live1213.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="hk_phoenix_info" group-title="HK",凤凰卫视资讯台
+http://sg.jjg.ccwu.cc/stream/live1210.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="hk_phoenix_info" group-title="HK",凤凰卫视资讯台
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
+#EXTINF:-1 tvg-id="hk_phoenix_info" group-title="HK",凤凰卫视资讯台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+#EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
+#EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
+#EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ttv" group-title="TW",台视
+http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
+#EXTINF:-1 tvg-id="tw_ttv" group-title="TW",台视
+https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
+#EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
+http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台
+https://cc.qquu.bid/nas2-hotel/stream/live1204.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
+http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
+http://50.7.38.210:8072/Tvbasia/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ebcsuper" group-title="TW",東森超視HD |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
+http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ebcsuper" group-title="TW",東森超視HD
+https://cc.qquu.bid/nas2-hotel/stream/live1180.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ebcamerica" group-title="TW",东森美洲
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 tvg-id="tw_ebcamerica" group-title="TW",东森美洲 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
+http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_titv" group-title="TW",原住民
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_titv" group-title="TW",原住民
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="tw_bltv" group-title="TW",生命
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_bltv" group-title="TW",生命
+http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
+#EXTINF:-1 tvg-id="tw_bltv" group-title="TW",生命
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 tvg-id="tw_ebcmovie" group-title="TW",东森电影台
+http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171
+#EXTINF:-1 tvg-id="tw_ebcmovie" group-title="TW",东森电影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-id="tw_ebcworld" group-title="TW",东森洋片台
+http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="tw_ebcworld" group-title="TW",东森洋片台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+#EXTINF:-1 tvg-id="tw_vlmovie" group-title="TW",纬来电影台
+http://50.7.38.210:8072/videolandmovie/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_vlmovie" group-title="TW",纬来电影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-id="tw_lhmovie" group-title="TW",龍華電影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhdy
+#EXTINF:-1 tvg-id="tw_lhmovie" group-title="TW",龍華電影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhdy
+#EXTINF:-1 tvg-id="tw_jtmovie" group-title="TW",靖天電影 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+#EXTINF:-1 tvg-id="tw_celestialc" group-title="TW",天映經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
+#EXTINF:-1 tvg-id="tw_celestial" group-title="TW",天映 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/typd2
+#EXTINF:-1 tvg-id="tw_celestial" group-title="TW",天映
+http://50.7.38.210:8072/Celestial/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_hollywood" group-title="TW",好莱坞
+http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
+#EXTINF:-1 tvg-id="tw_lstime" group-title="TW",龙祥时代
+http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
+#EXTINF:-1 tvg-id="tw_vlyule" group-title="TW",纬来育乐台
+http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d
+#EXTINF:-1 tvg-id="tw_vlyule" group-title="TW",纬来育乐台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
+#EXTINF:-1 tvg-id="tw_vlzonghe" group-title="TW",纬来综合台
+http://50.7.38.210:8072/videolandzonghe/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_vlzonghe" group-title="TW",纬来综合台
+https://cc.qquu.bid/nas2-hotel/stream/live1044.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_vlzonghe" group-title="TW",纬来综合台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
+#EXTINF:-1 tvg-id="tw_ctient" group-title="TW",中天娱乐台
+http://50.7.38.210:8072/ctient/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ctient" group-title="TW",中天娱乐台
+https://cc.qquu.bid/nas2-hotel/stream/live1023.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ctizonghe" group-title="TW",中天综合台
+http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ctizonghe" group-title="TW",中天综合台
+https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻
+http://50.7.38.210:8072/ctinews/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="tw_setnews" group-title="TW",三立新闻台
+https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_settw" group-title="TW",三立台湾
+http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_settw" group-title="TW",三立台湾
+https://cc.qquu.bid/nas2-hotel/stream/live1021.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
+http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
+#EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
+https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_setinews" group-title="TW",iNEWS |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://220.135.64.124:5050/iNEWS/index.m3u8?proxy=true
+#EXTINF:-1 tvg-id="tw_setinews" group-title="TW",iNEWS
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_gmmdrama" group-title="TW",八大戏剧台
+http://50.7.38.210:8072/badadrama/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_gmmdrama" group-title="TW",八大戏剧台
+https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_gmmzonghe" group-title="TW",八大综合台
+https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_gmmzonghe" group-title="TW",八大综合台
+http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
+#EXTINF:-1 tvg-id="tw_gmmfirst" group-title="TW",八大第一
+http://50.7.38.210:8072/badafirst/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_gmmfirst" group-title="TW",八大第一
+https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_lhdrama" group-title="TW",龍華戲劇台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhxj
+#EXTINF:-1 tvg-id="tw_lhdrama" group-title="TW",龍華戲劇台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhxj
+#EXTINF:-1 tvg-id="tw_lhidol" group-title="TW",龍華偶像台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhox
+#EXTINF:-1 tvg-id="tw_lhidol" group-title="TW",龍華偶像台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhox
+#EXTINF:-1 tvg-id="tw_lhcartoon" group-title="TW",龍華卡通台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+#EXTINF:-1 tvg-id="tw_lhclassic" group-title="TW",龍華經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhjd
+#EXTINF:-1 tvg-id="tw_lhclassic" group-title="TW",龍華經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhjd
+#EXTINF:-1 tvg-id="tw_lhhollywood" group-title="TW",龍華洋片 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhyp
+#EXTINF:-1 tvg-id="tw_lhhollywood" group-title="TW",龍華洋片 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhyp
+#EXTINF:-1 tvg-id="tw_lhkorea" group-title="TW",龍華日韓台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://8.fast.hidns.vip/163189/lhrh
+#EXTINF:-1 tvg-id="tw_lhkorea" group-title="TW",龍華日韓台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn5.163189.xyz/163189/lhrh
+#EXTINF:-1 tvg-id="tw_pts" group-title="TW",公视
+http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
+#EXTINF:-1 tvg-id="tw_pts" group-title="TW",公视
+https://cc.qquu.bid/nas2-hotel/stream/live1201.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视
+http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
+#EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视
+https://cc.qquu.bid/nas2-hotel/stream/live1049.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+#EXTINF:-1 tvg-id="tw_ctsnews" group-title="TW",华视新闻资讯台
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
+http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
+#EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
+https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
+http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true
+#EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
+http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ctvjingcai" group-title="TW",中視菁采
+https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
+http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
+https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-id="tw_ftvvariety" group-title="TW",民视综艺 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+#EXTINF:-1 tvg-id="tw_ftvdrama" group-title="TW",民视影剧 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+#EXTINF:-1 tvg-id="tw_ftvtaiwan" group-title="TW",民视台湾台
+http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ftvtaiwan" group-title="TW",民视台湾台
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1105.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ftvfirst" group-title="TW",民視第一台
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_tvbsent" group-title="TW",欢乐台
+http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
+#EXTINF:-1 tvg-id="tw_tvbsent" group-title="TW",欢乐台
+https://cc.qquu.bid/nas2-hotel/stream/live1018.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ebczonghe" group-title="TW",东森综合台
+http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f
+#EXTINF:-1 tvg-id="tw_ebcnews" group-title="TW",东森新闻
+http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
+#EXTINF:-1 tvg-id="tw_ebcnews" group-title="TW",东森新闻
+https://cc.qquu.bid/nas2-hotel/stream/live1014.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ebcdrama" group-title="TW",东森戏剧台
+http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=21e68f0ed10b80837d69f731f8f7b6f0
+#EXTINF:-1 tvg-id="tw_ebcdrama" group-title="TW",东森戏剧台
+https://cc.qquu.bid/nas2-hotel/stream/live1042.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_jet" group-title="TW",JET
+http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
+#EXTINF:-1 tvg-id="tw_jet" group-title="TW",JET
+https://cc.qquu.bid/nas2-hotel/stream/live1009.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-id="tw_ftvnews2" group-title="TW",非凡新聞台
+http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="jp_ntv" group-title="JP",日本电视 |ref=https://mov3.co/
+https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="jp_tvasahi" group-title="JP",TV朝日 |ref=https://mov3.co/
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="jp_tbs" group-title="JP",TBS 电视台 |ref=https://mov3.co/
+https://tbs5.mov3.co/hls/tbs.m3u8
+#EXTINF:-1 tvg-id="jp_fuji" group-title="JP",富士台 |ref=https://mov3.co/
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="jp_tvtokyo" group-title="JP",东京台 |ref=https://mov3.co/
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="jp_ntvnews" group-title="JP",日视 NEWS
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="jp_mbsnews" group-title="JP",MBS 新闻
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="kr_sbs" group-title="KR",SBS 韩国
+http://50.7.38.210:8072/sbs/playlist.m3u8
+#EXTINF:-1 tvg-id="kr_tvchosun" group-title="KR",TV 朝鲜 |ref=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:-1 tvg-id="kr_tvchosun2" group-title="KR",TV 朝鲜 2 |ref=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:-1 tvg-id="kr_kctv" group-title="KR",KCTV 济州
+http://119.77.96.184:1935/chn21/chn21/playlist.m3u8
+#EXTINF:-1 tvg-id="kr_kctv" group-title="KR",KCTV 济州
+http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
+#EXTINF:-1 tvg-id="n_abcnews_live" group-title="NEWS",ABC
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="n_abcnews_au" group-title="NEWS",ABC AU
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="n_reuters" group-title="NEWS",Reuters
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="n_scripps" group-title="NEWS",Scripps
+https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="n_livenowfox" group-title="NEWS",LiveNOW
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="n_newsmax" group-title="NEWS",Newsmax
+https://dash3.antik.sk/live/test_newsmax_avc/playlist.m3u8
+#EXTINF:-1 tvg-id="n_skynews" group-title="NEWS",Sky
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+#EXTINF:-1 tvg-id="n_cnbc_eu" group-title="NEWS",CNBC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="n_dw_en" group-title="NEWS",DW
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-id="n_france24_en" group-title="NEWS",F24
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="n_france24_en" group-title="NEWS",F24
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="n_euronews_en" group-title="NEWS",Euronews
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:-1 tvg-id="n_euronews_en" group-title="NEWS",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="n_africanews_en" group-title="NEWS",Africa
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="n_aje" group-title="NEWS",AJE
+https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="n_aje" group-title="NEWS",AJE
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="n_aja" group-title="NEWS",AJA
+https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-id="n_alarabiya_en" group-title="NEWS",Arabiya
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="n_skynewsarabia" group-title="NEWS",Sky AR
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+#EXTINF:-1 tvg-id="n_cna" group-title="NEWS",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="n_arirang" group-title="NEWS",Arirang
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="n_trtworld" group-title="NEWS",TRT
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="n_welt" group-title="NEWS",WELT
+https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="n_i24_en" group-title="NEWS",i24
+https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
+#EXTINF:-1 tvg-id="n_ndtv" group-title="NEWS",NDTV
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-id="n_wion" group-title="NEWS",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-id="mz_zonghe" group-title="MZ",梅州一套
+https://livepull.hellohakka.cn/live/ch_zonghe.m3u8
+#EXTINF:-1 tvg-id="mz_kejiashenghuo" group-title="MZ",梅州二套
+https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
+#EXTINF:-1 tvg-id="sh_dfws" group-title="SH",上海卫视
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 tvg-id="sh_dfws" group-title="SH",上海卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="sh_dfws4k" group-title="SH",东方4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-id="cctv1" group-title="CCTV",CCTV-1综合
+http://50.7.38.210:8072/cctv1/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv1" group-title="CCTV",CCTV-1综合
+http://gmxw.7766.org:808/hls/19/index.m3u8
+#EXTINF:-1 tvg-id="cctv2" group-title="CCTV",CCTV-2财经
+http://50.7.38.210:8072/cctv2/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv2" group-title="CCTV",CCTV-2财经
+http://gmxw.7766.org:808/hls/20/index.m3u8
+#EXTINF:-1 tvg-id="cctv3" group-title="CCTV",CCTV-3综艺
+http://50.7.38.210:8072/cctv3/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv3" group-title="CCTV",CCTV-3综艺
+http://gmxw.7766.org:808/hls/91/index.m3u8
+#EXTINF:-1 tvg-id="cctv4" group-title="CCTV",CCTV-4中文国际
+http://50.7.38.210:8072/cctv4/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv5" group-title="CCTV",CCTV-5体育
+http://50.7.38.210:8072/cctv5/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv5" group-title="CCTV",CCTV-5体育
+http://gmxw.7766.org:808/hls/93/index.m3u8
+#EXTINF:-1 tvg-id="cctv5plus" group-title="CCTV",CCTV-5+体育赛事
+http://50.7.38.210:8072/cctv5plus/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
+http://50.7.38.210:8072/cctv6/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
+http://gmxw.7766.org:808/hls/94/index.m3u8
+#EXTINF:-1 tvg-id="cctv7" group-title="CCTV",CCTV-7国防军事
+http://50.7.38.210:8072/cctv7/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv8" group-title="CCTV",CCTV-8电视剧
+http://50.7.38.210:8072/cctv8hd/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv8" group-title="CCTV",CCTV-8电视剧
+http://gmxw.7766.org:808/hls/96/index.m3u8
+#EXTINF:-1 tvg-id="cctv9" group-title="CCTV",CCTV-9纪录
+http://50.7.38.210:8072/cctv9hd/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv9" group-title="CCTV",CCTV-9纪录
+http://gmxw.7766.org:808/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="cctv10" group-title="CCTV",CCTV-10科教
+http://50.7.38.210:8072/cctv10hd/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv10" group-title="CCTV",CCTV-10科教
+http://gmxw.7766.org:808/hls/28/index.m3u8
+#EXTINF:-1 tvg-id="cctv11" group-title="CCTV",CCTV-11戏曲
+http://50.7.38.210:8072/cctv11/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv11" group-title="CCTV",CCTV-11戏曲
+http://gmxw.7766.org:808/hls/29/index.m3u8
+#EXTINF:-1 tvg-id="cctv12" group-title="CCTV",CCTV-12社会与法
+http://50.7.38.210:8072/cctv12/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv12" group-title="CCTV",CCTV-12社会与法
+http://gmxw.7766.org:808/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="cctv12" group-title="CCTV",CCTV-12社会与法
+http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="cctv13" group-title="CCTV",CCTV-13新闻
+http://50.7.38.210:8072/cctv13/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv13" group-title="CCTV",CCTV-13新闻
+http://gmxw.7766.org:808/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="cctv13" group-title="CCTV",CCTV-13新闻
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 tvg-id="cctv15" group-title="CCTV",CCTV-15音乐
+http://50.7.38.210:8072/cctv15/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv16" group-title="CCTV",CCTV-16奥林匹克
+http://50.7.38.210:8072/cctv16/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv16" group-title="CCTV",CCTV-16奥林匹克
+http://gmxw.7766.org:808/hls/169/index.m3u8
+#EXTINF:-1 tvg-id="cctv17" group-title="CCTV",CCTV-17农业农村
+http://50.7.38.210:8072/cctv17/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv17" group-title="CCTV",CCTV-17农业农村
+http://gmxw.7766.org:808/hls/35/index.m3u8

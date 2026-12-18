@@ -1,0 +1,2359 @@
+{
+ "version": 9,
+ "updated": "2026-12-18",
+ "channels": [
+  {
+   "id": "hk_jade",
+   "group": "HK",
+   "abbr": "翡翠",
+   "name": "翡翠台",
+   "m3u": [
+    "翡翠台4K",
+    "翡翠台",
+    "翡翠"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn3.indevs.in/stream/tvb/fct/"
+    }
+   ]
+  },
+  {
+   "id": "hk_pearl",
+   "group": "HK",
+   "abbr": "明珠",
+   "name": "明珠台",
+   "m3u": [
+    "明珠台",
+    "明珠"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/mzt",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn3.indevs.in/stream/tvb/mzt/"
+    }
+   ]
+  },
+  {
+   "id": "hk_tvbplus",
+   "group": "HK",
+   "abbr": "TVB+",
+   "name": "TVB Plus",
+   "m3u": [
+    "TVB Plus",
+    "TVB+"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/tvbp",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn3.indevs.in/stream/tvb/tvbp/"
+    }
+   ]
+  },
+  {
+   "id": "hk_tvbnews",
+   "group": "HK",
+   "abbr": "无线新闻",
+   "name": "无线新闻台",
+   "m3u": [
+    "无线新闻台",
+    "無綫新聞台",
+    "無線新聞台",
+    "无线新闻",
+    "無綫新聞",
+    "TVB新闻台",
+    "TVB新聞台",
+    "互动新闻台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/inews_twn/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "hk_rthk31",
+   "group": "HK",
+   "abbr": "港台31",
+   "name": "港台电视31",
+   "m3u": [
+    "RTHK 31",
+    "港台电视31",
+    "港台31"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/rthk31",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://fast.hidns.vip/163189/rthk31",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_rthk32",
+   "group": "HK",
+   "abbr": "港台32",
+   "name": "港台电视32",
+   "m3u": [
+    "RTHK 32",
+    "港台电视32",
+    "港台32"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/rthk32",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://fast.hidns.vip/163189/rthk32",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_rthk33",
+   "group": "HK",
+   "abbr": "港台33",
+   "name": "港台电视33",
+   "m3u": [
+    "RTHK 33",
+    "RTHK33",
+    "RTHK TV 33",
+    "港台电视33",
+    "港台電視33",
+    "港台33"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_rthk34",
+   "group": "HK",
+   "abbr": "港台34",
+   "name": "港台电视34",
+   "m3u": [
+    "RTHK 34",
+    "RTHK34",
+    "RTHK TV 34",
+    "港台电视34",
+    "港台電視34",
+    "港台34"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_hoy76",
+   "group": "HK",
+   "abbr": "HOY76",
+   "name": "HOY 76",
+   "m3u": [
+    "HOY 76",
+    "HOY76",
+    "HOY TV 76"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_hoy77",
+   "group": "HK",
+   "abbr": "HOY77",
+   "name": "HOY 77",
+   "m3u": [
+    "HOY 77",
+    "HOY77",
+    "HOY TV",
+    "HOY TV 77"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/hoy"
+    }
+   ]
+  },
+  {
+   "id": "hk_hoy78",
+   "group": "HK",
+   "abbr": "HOY78",
+   "name": "HOY 78",
+   "m3u": [
+    "香港-HOY资讯台",
+    "HOY 78",
+    "HOY78",
+    "HOY Infotainment"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/hoy78",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://fast.hidns.vip/163189/hoy78",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_millennium",
+   "group": "HK",
+   "abbr": "千禧",
+   "name": "千禧经典台",
+   "m3u": [
+    "千禧经典台",
+    "千禧經典台",
+    "千禧经典",
+    "千禧經典",
+    "TVB经典台",
+    "千禧"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/tvbc",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_tvbent",
+   "group": "HK",
+   "abbr": "TVB娱闻",
+   "name": "TVB 娱乐新闻台",
+   "m3u": [
+    "香港-TVB娱乐新闻台",
+    "TVB娱乐新闻台",
+    "TVB 娱乐新闻台",
+    "TVB娛樂新聞台",
+    "TVB娱闻"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_now",
+   "group": "HK",
+   "abbr": "NOW",
+   "name": "NOW 新闻台",
+   "m3u": [
+    "香港-NOW新闻台",
+    "NOW NEWS",
+    "NOW新闻台",
+    "now新聞台",
+    "NOW 新闻台",
+    "NOW"
+   ],
+   "sources": [
+    {
+     "url": "https://fast.hidns.vip/163189/now",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn5.163189.xyz/163189/now",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_phoenix_cn",
+   "group": "HK",
+   "abbr": "凤凰中文",
+   "name": "凤凰卫视中文台",
+   "m3u": [
+    "鳯凰衛視中文",
+    "凤凰中文",
+    "凤凰卫视中文台",
+    "鳯凰衛視"
+   ],
+   "sources": [
+    {
+     "url": "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0"
+    },
+    {
+     "url": "http://sg.jjg.ccwu.cc/stream/live1213.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "hk_phoenix_info",
+   "group": "HK",
+   "abbr": "凤凰资讯",
+   "name": "凤凰卫视资讯台",
+   "m3u": [
+    "鳯凰衛視資訊",
+    "鳳凰資訊台",
+    "香港-凤凰资讯台",
+    "凤凰资讯",
+    "凤凰资讯台",
+    "凤凰卫视资讯台"
+   ],
+   "sources": [
+    {
+     "url": "http://sg.jjg.ccwu.cc/stream/live1210.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "hk_phoenix_hk",
+   "group": "HK",
+   "abbr": "凤凰香港",
+   "name": "凤凰卫视香港台",
+   "m3u": [
+    "凤凰香港",
+    "凤凰香港台",
+    "鳳凰香港台",
+    "凤凰卫视香港台"
+   ],
+   "sources": [
+    {
+     "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ttvnews",
+   "group": "TW",
+   "abbr": "台视新闻",
+   "name": "台视新闻台",
+   "m3u": [
+    "台視新聞HD",
+    "台视新闻",
+    "台视新闻 HD",
+    "台视新闻台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4"
+    },
+    {
+     "url": "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
+     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+     "ref": "http://38.64.72.148/"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ttv",
+   "group": "TW",
+   "abbr": "台视",
+   "name": "台视",
+   "m3u": [
+    "台视"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvnews",
+   "group": "TW",
+   "abbr": "民视新闻",
+   "name": "民视新闻台",
+   "m3u": [
+    "民視新聞HD",
+    "民视新闻",
+    "民视新闻台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b"
+    },
+    {
+     "url": "http://38.64.72.148/hls/modn/list/4012/playlist.m3u8",
+     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+     "ref": "http://38.64.72.148/"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1204.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_tvbsasia",
+   "group": "TW",
+   "abbr": "TVBS",
+   "name": "TVBS 亚洲台",
+   "m3u": [
+    "TVBS Asia",
+    "TVBS亚洲",
+    "TVBS亞洲",
+    "TVBS 亚洲台",
+    "TVBS"
+   ],
+   "sources": [
+    {
+     "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8"
+    },
+    {
+     "url": "http://50.7.38.210:8072/Tvbasia/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcsuper",
+   "group": "TW",
+   "abbr": "东森超视",
+   "name": "东森超视",
+   "m3u": [
+    "东森超视",
+    "东森超视34.5",
+    "東森超視HD"
+   ],
+   "sources": [
+    {
+     "url": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
+     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+     "ref": "http://38.64.72.148/"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1180.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcamerica",
+   "group": "TW",
+   "abbr": "东森美洲",
+   "name": "东森美洲卫视",
+   "m3u": [
+    "东森美洲卫视",
+    "东森美洲"
+   ],
+   "sources": [
+    {
+     "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8"
+    },
+    {
+     "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
+     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+     "ref": "http://38.64.72.148/"
+    }
+   ]
+  },
+  {
+   "id": "tw_titv",
+   "group": "TW",
+   "abbr": "原住民",
+   "name": "原住民族电视",
+   "m3u": [
+    "原住民族電視",
+    "原住民族电视",
+    "原住民"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_bltv",
+   "group": "TW",
+   "abbr": "生命",
+   "name": "生命电视台",
+   "m3u": [
+    "生命电视台",
+    "生命電視台",
+    "生命電視",
+    "生命"
+   ],
+   "sources": [
+    {
+     "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8"
+    },
+    {
+     "url": "http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8"
+    },
+    {
+     "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcmovie",
+   "group": "TW",
+   "abbr": "东森电影",
+   "name": "东森电影台",
+   "m3u": [
+    "東森電影HD",
+    "东森电影",
+    "东森电影台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcworld",
+   "group": "TW",
+   "abbr": "东森洋片",
+   "name": "东森洋片台",
+   "m3u": [
+    "東森洋片",
+    "东森洋片",
+    "东森洋片台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_vlmovie",
+   "group": "TW",
+   "abbr": "纬来电影",
+   "name": "纬来电影台",
+   "m3u": [
+    "緯來電影HD",
+    "纬来电影",
+    "纬来电影台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/videolandmovie/playlist.m3u8"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhmovie",
+   "group": "TW",
+   "abbr": "龙华电影",
+   "name": "龙华电影台",
+   "m3u": [
+    "龙华电影",
+    "龙华电影台",
+    "龍華電影",
+    "龍華電影台"
+   ],
+   "sources": [
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhdy",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhdy",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_jtmovie",
+   "group": "TW",
+   "abbr": "靖天电影",
+   "name": "靖天电影台",
+   "m3u": [
+    "靖天映画",
+    "靖天电影",
+    "靖天电影台",
+    "靖天電影"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_celestialc",
+   "group": "TW",
+   "abbr": "天映经典",
+   "name": "天映经典台",
+   "m3u": [
+    "天映经典",
+    "天映经典台",
+    "天映經典",
+    "天映經典台"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_celestial",
+   "group": "TW",
+   "abbr": "天映",
+   "name": "天映频道",
+   "m3u": [
+    "天映频道",
+    "天映頻道電影",
+    "天映频道(MAS)",
+    "天映"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/typd2",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "http://50.7.38.210:8072/Celestial/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_hollywood",
+   "group": "TW",
+   "abbr": "好莱坞",
+   "name": "好莱坞电影台",
+   "m3u": [
+    "好萊塢電影HD",
+    "好莱坞电影台",
+    "好莱坞"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1"
+    }
+   ]
+  },
+  {
+   "id": "tw_lstime",
+   "group": "TW",
+   "abbr": "龙祥时代",
+   "name": "龙祥时代电影台",
+   "m3u": [
+    "龍祥時代HD",
+    "龙祥时代电影台",
+    "龙祥时代"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2"
+    }
+   ]
+  },
+  {
+   "id": "tw_vlyule",
+   "group": "TW",
+   "abbr": "纬来育乐",
+   "name": "纬来育乐台",
+   "m3u": [
+    "緯來育樂HD",
+    "纬来育乐",
+    "纬来育乐台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_vlzonghe",
+   "group": "TW",
+   "abbr": "纬来综合",
+   "name": "纬来综合台",
+   "m3u": [
+    "緯來綜合HD",
+    "纬来综合",
+    "纬来综合台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/videolandzonghe/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1044.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctient",
+   "group": "TW",
+   "abbr": "中天娱乐",
+   "name": "中天娱乐台",
+   "m3u": [
+    "中天娛樂HD",
+    "中天娱乐",
+    "中天娱乐台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ctient/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1023.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctizonghe",
+   "group": "TW",
+   "abbr": "中天综合",
+   "name": "中天综合台",
+   "m3u": [
+    "中天綜合HD",
+    "中天综合",
+    "中天综合台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ctizhonghe/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctinews",
+   "group": "TW",
+   "abbr": "中天新闻",
+   "name": "中天新闻台",
+   "m3u": [
+    "中天新聞",
+    "中天新闻台",
+    "中天新闻"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ctinews/playlist.m3u8"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_setnews",
+   "group": "TW",
+   "abbr": "三立新闻",
+   "name": "三立新闻台",
+   "m3u": [
+    "三立新闻",
+    "三立新聞HD",
+    "三立新闻台"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_settw",
+   "group": "TW",
+   "abbr": "三立台湾",
+   "name": "三立台湾台",
+   "m3u": [
+    "三立台灣HD",
+    "三立台湾台",
+    "三立台湾"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1021.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_setcity",
+   "group": "TW",
+   "abbr": "三立都会",
+   "name": "三立都会台",
+   "m3u": [
+    "三立都會HD",
+    "三立都会台",
+    "三立都会"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_setinews",
+   "group": "TW",
+   "abbr": "iNEWS",
+   "name": "三立 iNEWS",
+   "m3u": [
+    "三立iNEWS",
+    "三立 iNEWS",
+    "iNEWS"
+   ],
+   "sources": [
+    {
+     "url": "http://220.135.64.124:5050/iNEWS/index.m3u8?proxy=true",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_gmmdrama",
+   "group": "TW",
+   "abbr": "八大戏剧",
+   "name": "八大戏剧台",
+   "m3u": [
+    "八大戲劇HD",
+    "八大戏剧",
+    "八大戏剧台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/badadrama/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_gmmzonghe",
+   "group": "TW",
+   "abbr": "八大综合",
+   "name": "八大综合台",
+   "m3u": [
+    "八大綜合HD",
+    "八大综合",
+    "八大综合台"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13"
+    }
+   ]
+  },
+  {
+   "id": "tw_gmmfirst",
+   "group": "TW",
+   "abbr": "八大第一",
+   "name": "八大第一台",
+   "m3u": [
+    "八大第一HD",
+    "八大第一台",
+    "八大第一"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/badafirst/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhdrama",
+   "group": "TW",
+   "abbr": "龙华戏剧",
+   "name": "龙华戏剧台",
+   "m3u": [
+    "龙华戏剧",
+    "龙华戏剧台",
+    "龍華戲劇",
+    "龍華戲劇台"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhxj",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhxj",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhidol",
+   "group": "TW",
+   "abbr": "龙华偶像",
+   "name": "龙华偶像台",
+   "m3u": [
+    "龙华偶像",
+    "龙华偶像台",
+    "龍華偶像",
+    "龍華偶像台"
+   ],
+   "sources": [
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhox",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhox",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhcartoon",
+   "group": "TW",
+   "abbr": "龙华卡通",
+   "name": "龙华卡通台",
+   "m3u": [
+    "龙华卡通",
+    "龙华卡通台",
+    "龍華卡通",
+    "龍華卡通台"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhclassic",
+   "group": "TW",
+   "abbr": "龙华经典",
+   "name": "龙华经典台",
+   "m3u": [
+    "龙华经典",
+    "龙华经典台",
+    "龍華經典",
+    "龍華經典台"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhjd",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhjd",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhhollywood",
+   "group": "TW",
+   "abbr": "龙华洋片",
+   "name": "龙华洋片台",
+   "m3u": [
+    "龙华洋片",
+    "龙华洋片台",
+    "龍華洋片"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhyp",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhyp",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_lhkorea",
+   "group": "TW",
+   "abbr": "龙华日韩",
+   "name": "龙华日韩台",
+   "m3u": [
+    "龙华日韩",
+    "龙华日韩台",
+    "龍華日韓",
+    "龍華日韓台"
+   ],
+   "sources": [
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhrh",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    {
+     "url": "https://cdn5.163189.xyz/163189/lhrh",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_pts",
+   "group": "TW",
+   "abbr": "公视",
+   "name": "公视",
+   "m3u": [
+    "公視HD",
+    "公视"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1201.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_cts",
+   "group": "TW",
+   "abbr": "华视",
+   "name": "华视",
+   "m3u": [
+    "華視HD",
+    "华视"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1049.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctsnews",
+   "group": "TW",
+   "abbr": "华视新闻",
+   "name": "华视新闻资讯台",
+   "m3u": [
+    "华视新闻资讯",
+    "華視新聞資訊HD",
+    "华视新闻",
+    "华视新闻资讯台"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctv",
+   "group": "TW",
+   "abbr": "中视",
+   "name": "中视",
+   "m3u": [
+    "中視HD",
+    "中视",
+    "中視"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctvnews",
+   "group": "TW",
+   "abbr": "中视新闻",
+   "name": "中视新闻台",
+   "m3u": [
+    "中视新闻",
+    "中視新聞HD",
+    "中视新闻台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctvjingcai",
+   "group": "TW",
+   "abbr": "中视菁采",
+   "name": "中视菁采台",
+   "m3u": [
+    "中视菁采",
+    "中視菁采HD",
+    "中视菁采台",
+    "中視菁采"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftv",
+   "group": "TW",
+   "abbr": "民视",
+   "name": "民视",
+   "m3u": [
+    "民視HD",
+    "民视"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    },
+    {
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvvariety",
+   "group": "TW",
+   "abbr": "民视综艺",
+   "name": "民视综艺台",
+   "m3u": [
+    "民视综艺台",
+    "民視綜藝台",
+    "民视综艺"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvdrama",
+   "group": "TW",
+   "abbr": "民视影剧",
+   "name": "民视影剧台",
+   "m3u": [
+    "民视影剧台",
+    "民視影劇台",
+    "民视影剧"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
+     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvtaiwan",
+   "group": "TW",
+   "abbr": "民视台湾",
+   "name": "民视台湾台",
+   "m3u": [
+    "民视台湾",
+    "民視台灣",
+    "民视台湾台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1105.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvfirst",
+   "group": "TW",
+   "abbr": "民视第一",
+   "name": "民视第一台",
+   "m3u": [
+    "民视第一",
+    "民視第一",
+    "民视第一台",
+    "民視第一台"
+   ],
+   "sources": [
+    {
+     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_tvbsent",
+   "group": "TW",
+   "abbr": "欢乐台",
+   "name": "TVBS 欢乐台",
+   "m3u": [
+    "TVBS欢乐台",
+    "TVBS歡樂HD",
+    "TVBS欢乐",
+    "TVBS 欢乐台",
+    "欢乐台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1018.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebczonghe",
+   "group": "TW",
+   "abbr": "东森综合",
+   "name": "东森综合台",
+   "m3u": [
+    "东森综合",
+    "東森綜合HD",
+    "东森综合台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcnews",
+   "group": "TW",
+   "abbr": "东森新闻",
+   "name": "东森新闻台",
+   "m3u": [
+    "东森新闻台",
+    "東森新聞HD",
+    "东森新闻"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1014.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ebcdrama",
+   "group": "TW",
+   "abbr": "东森戏剧",
+   "name": "东森戏剧台",
+   "m3u": [
+    "東森戲劇HD",
+    "东森戏剧",
+    "东森戏剧台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=21e68f0ed10b80837d69f731f8f7b6f0"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1042.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_jet",
+   "group": "TW",
+   "abbr": "JET",
+   "name": "JET 综合台",
+   "m3u": [
+    "JET綜合HD",
+    "JET 综合台",
+    "JET"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e"
+    },
+    {
+     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1009.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvnews2",
+   "group": "TW",
+   "abbr": "非凡新闻",
+   "name": "非凡新闻台",
+   "m3u": [
+    "非凡新闻",
+    "非凡新聞HD",
+    "非凡新闻台",
+    "非凡新聞台"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/feifannews_twn/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "jp_nhkworld",
+   "group": "JP",
+   "abbr": "NHKWorld",
+   "name": "NHK WORLD-JAPAN",
+   "m3u": [
+    "NHK WORLD-JAPAN",
+    "NHK WORLD",
+    "NHK World Japan",
+    "NHK世界台",
+    "NHK World",
+    "NHKWorld"
+   ],
+   "sources": [
+    {
+     "url": "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8"
+    },
+    {
+     "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "jp_ntv",
+   "group": "JP",
+   "abbr": "日本テレビ",
+   "name": "日本电视台",
+   "m3u": [
+    "日本电视台",
+    "日テレ",
+    "日本テレビ",
+    "NTV",
+    "日本电视"
+   ],
+   "sources": [
+    {
+     "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
+     "ref": "https://mov3.co/"
+    }
+   ]
+  },
+  {
+   "id": "jp_tvasahi",
+   "group": "JP",
+   "abbr": "テレビ朝日",
+   "name": "朝日电视台",
+   "m3u": [
+    "朝日电视台",
+    "テレビ朝日",
+    "TV Asahi",
+    "TV朝日"
+   ],
+   "sources": [
+    {
+     "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+     "ref": "https://mov3.co/"
+    }
+   ]
+  },
+  {
+   "id": "jp_tbs",
+   "group": "JP",
+   "abbr": "TBS",
+   "name": "TBS 电视台",
+   "m3u": [
+    "TBS",
+    "TBS电视台",
+    "TBSテレビ",
+    "东京放送",
+    "TBS 电视台"
+   ],
+   "sources": [
+    {
+     "url": "https://tbs5.mov3.co/hls/tbs.m3u8",
+     "ref": "https://mov3.co/"
+    }
+   ]
+  },
+  {
+   "id": "jp_fuji",
+   "group": "JP",
+   "abbr": "フジテレビ",
+   "name": "富士电视台",
+   "m3u": [
+    "富士电视台",
+    "フジテレビ",
+    "Fuji TV",
+    "富士台"
+   ],
+   "sources": [
+    {
+     "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+     "ref": "https://mov3.co/"
+    }
+   ]
+  },
+  {
+   "id": "jp_tvtokyo",
+   "group": "JP",
+   "abbr": "テレビ東京",
+   "name": "东京电视台",
+   "m3u": [
+    "东京电视台",
+    "テレビ東京",
+    "TV Tokyo",
+    "东京台"
+   ],
+   "sources": [
+    {
+     "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+     "ref": "https://mov3.co/"
+    }
+   ]
+  },
+  {
+   "id": "jp_ntvnews",
+   "group": "JP",
+   "abbr": "日テレNEWS",
+   "name": "日视 NEWS",
+   "m3u": [
+    "日视NEWS",
+    "日テレNEWS",
+    "日テレNEWS24",
+    "NTV NEWS",
+    "日本电视台新闻",
+    "日视 NEWS"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "jp_mbsnews",
+   "group": "JP",
+   "abbr": "MBS NEWS",
+   "name": "MBS 新闻",
+   "m3u": [
+    "MBS新闻",
+    "MBS NEWS",
+    "毎日放送",
+    "MBS",
+    "MBS 新闻"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "kr_sbs",
+   "group": "KR",
+   "abbr": "SBS",
+   "name": "SBS 韩国",
+   "m3u": [
+    "SBS",
+    "SBS韩国",
+    "SBS Korea",
+    "首尔放送",
+    "SBS 韩国"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/sbs/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "kr_tvchosun",
+   "group": "KR",
+   "abbr": "TV조선",
+   "name": "TV 朝鲜",
+   "m3u": [
+    "TV朝鲜",
+    "TV Chosun",
+    "TV조선",
+    "朝鲜电视",
+    "TV 朝鲜"
+   ],
+   "sources": [
+    {
+     "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8",
+     "ref": "http://broadcast.tvchosun.com/onair/on.cstv"
+    }
+   ]
+  },
+  {
+   "id": "kr_tvchosun2",
+   "group": "KR",
+   "abbr": "TV조선2",
+   "name": "TV 朝鲜 2",
+   "m3u": [
+    "TV朝鲜2",
+    "TV Chosun 2",
+    "TV조선2",
+    "TV 朝鲜 2"
+   ],
+   "sources": [
+    {
+     "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
+     "ref": "http://broadcast.tvchosun.com/onair/on2.cstv"
+    }
+   ]
+  },
+  {
+   "id": "kr_kctv",
+   "group": "KR",
+   "abbr": "KCTV",
+   "name": "KCTV 济州",
+   "m3u": [
+    "KCTV",
+    "KCTV济州",
+    "KCTV Jeju",
+    "济州KCTV",
+    "KCTV 济州"
+   ],
+   "sources": [
+    {
+     "url": "http://119.77.96.184:1935/chn21/chn21/playlist.m3u8"
+    },
+    {
+     "url": "http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_abcnews_live",
+   "group": "NEWS",
+   "abbr": "ABC",
+   "name": "ABC News Live（美国）",
+   "m3u": [
+    "ABC News Live（美国）",
+    "ABC"
+   ],
+   "sources": [
+    {
+     "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_abcnews_au",
+   "group": "NEWS",
+   "abbr": "ABC AU",
+   "name": "ABC News（澳大利亚）",
+   "m3u": [
+    "ABC News（澳大利亚）",
+    "ABC AU"
+   ],
+   "sources": [
+    {
+     "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_reuters",
+   "group": "NEWS",
+   "abbr": "Reuters",
+   "name": "Reuters TV（路透社）",
+   "m3u": [
+    "Reuters TV（路透社）",
+    "Reuters"
+   ],
+   "sources": [
+    {
+     "url": "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_scripps",
+   "group": "NEWS",
+   "abbr": "Scripps",
+   "name": "Scripps News（美国）",
+   "m3u": [
+    "Scripps News（美国）",
+    "Scripps"
+   ],
+   "sources": [
+    {
+     "url": "https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_livenowfox",
+   "group": "NEWS",
+   "abbr": "LiveNOW",
+   "name": "LiveNOW from FOX（美国）",
+   "m3u": [
+    "LiveNOW from FOX（美国）",
+    "LiveNOW"
+   ],
+   "sources": [
+    {
+     "url": "https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_newsmax",
+   "group": "NEWS",
+   "abbr": "Newsmax",
+   "name": "Newsmax TV（美国）",
+   "m3u": [
+    "Newsmax TV（美国）",
+    "Newsmax"
+   ],
+   "sources": [
+    {
+     "url": "https://dash3.antik.sk/live/test_newsmax_avc/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_skynews",
+   "group": "NEWS",
+   "abbr": "Sky",
+   "name": "Sky News（英国）",
+   "m3u": [
+    "Sky News（英国）",
+    "Sky"
+   ],
+   "sources": [
+    {
+     "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_cnbc_eu",
+   "group": "NEWS",
+   "abbr": "CNBC",
+   "name": "CNBC Europe（财经）",
+   "m3u": [
+    "CNBC Europe（财经）",
+    "CNBC"
+   ],
+   "sources": [
+    {
+     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_dw_en",
+   "group": "NEWS",
+   "abbr": "DW",
+   "name": "DW English（德国之声）",
+   "m3u": [
+    "DW English（德国之声）",
+    "DW"
+   ],
+   "sources": [
+    {
+     "url": "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_france24_en",
+   "group": "NEWS",
+   "abbr": "F24",
+   "name": "France 24 English（法国）",
+   "m3u": [
+    "France 24 English（法国）",
+    "F24"
+   ],
+   "sources": [
+    {
+     "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+    },
+    {
+     "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_euronews_en",
+   "group": "NEWS",
+   "abbr": "Euronews",
+   "name": "Euronews English（欧洲新闻台）",
+   "m3u": [
+    "Euronews English（欧洲新闻台）",
+    "Euronews"
+   ],
+   "sources": [
+    {
+     "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
+    },
+    {
+     "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_africanews_en",
+   "group": "NEWS",
+   "abbr": "Africa",
+   "name": "Africanews English（非洲）",
+   "m3u": [
+    "Africanews English（非洲）",
+    "Africa"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_aje",
+   "group": "NEWS",
+   "abbr": "AJE",
+   "name": "Al Jazeera English（半岛英语）",
+   "m3u": [
+    "Al Jazeera English（半岛英语）",
+    "AJE"
+   ],
+   "sources": [
+    {
+     "url": "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8"
+    },
+    {
+     "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_aja",
+   "group": "NEWS",
+   "abbr": "AJA",
+   "name": "Al Jazeera Arabic（半岛阿拉伯语）",
+   "m3u": [
+    "Al Jazeera Arabic（半岛阿拉伯语）",
+    "AJA"
+   ],
+   "sources": [
+    {
+     "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_alarabiya_en",
+   "group": "NEWS",
+   "abbr": "Arabiya",
+   "name": "Al Arabiya English（阿拉伯电视台）",
+   "m3u": [
+    "Al Arabiya English（阿拉伯电视台）",
+    "Arabiya"
+   ],
+   "sources": [
+    {
+     "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_skynewsarabia",
+   "group": "NEWS",
+   "abbr": "Sky AR",
+   "name": "Sky News Arabia（阿拉伯天空新闻）",
+   "m3u": [
+    "Sky News Arabia（阿拉伯天空新闻）",
+    "Sky AR"
+   ],
+   "sources": [
+    {
+     "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_cna",
+   "group": "NEWS",
+   "abbr": "CNA",
+   "name": "CNA（新加坡亚洲新闻台）",
+   "m3u": [
+    "CNA（新加坡亚洲新闻台）",
+    "CNA"
+   ],
+   "sources": [
+    {
+     "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_arirang",
+   "group": "NEWS",
+   "abbr": "Arirang",
+   "name": "Arirang TV（韩国）",
+   "m3u": [
+    "Arirang TV（韩国）",
+    "Arirang"
+   ],
+   "sources": [
+    {
+     "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_trtworld",
+   "group": "NEWS",
+   "abbr": "TRT",
+   "name": "TRT World（土耳其）",
+   "m3u": [
+    "TRT World（土耳其）",
+    "TRT"
+   ],
+   "sources": [
+    {
+     "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_welt",
+   "group": "NEWS",
+   "abbr": "WELT",
+   "name": "WELT（德国）",
+   "m3u": [
+    "WELT（德国）",
+    "WELT"
+   ],
+   "sources": [
+    {
+     "url": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_i24_en",
+   "group": "NEWS",
+   "abbr": "i24",
+   "name": "i24NEWS English（以色列）",
+   "m3u": [
+    "i24NEWS English（以色列）",
+    "i24"
+   ],
+   "sources": [
+    {
+     "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_ndtv",
+   "group": "NEWS",
+   "abbr": "NDTV",
+   "name": "NDTV 24x7（印度）",
+   "m3u": [
+    "NDTV 24x7（印度）",
+    "NDTV"
+   ],
+   "sources": [
+    {
+     "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "n_wion",
+   "group": "NEWS",
+   "abbr": "WION",
+   "name": "WION（印度）",
+   "m3u": [
+    "WION（印度）",
+    "WION"
+   ],
+   "sources": [
+    {
+     "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "mz_zonghe",
+   "group": "MZ",
+   "abbr": "梅州综合",
+   "name": "梅州综合",
+   "m3u": [
+    "梅州综合",
+    "梅州综合频道",
+    "梅州电视台综合频道",
+    "梅州一套"
+   ],
+   "sources": [
+    {
+     "url": "https://livepull.hellohakka.cn/live/ch_zonghe.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "mz_kejiashenghuo",
+   "group": "MZ",
+   "abbr": "客家生活",
+   "name": "梅州客家生活",
+   "m3u": [
+    "梅州客家生活",
+    "客家生活",
+    "梅州客家生活频道",
+    "梅州二套"
+   ],
+   "sources": [
+    {
+     "url": "https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "sh_dfws",
+   "group": "SH",
+   "abbr": "东方卫视",
+   "name": "东方卫视",
+   "m3u": [
+    "东方卫视",
+    "上海东方卫视",
+    "東方衛視",
+    "上海卫视"
+   ],
+   "sources": [
+    {
+     "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
+    },
+    {
+     "url": "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009"
+    }
+   ]
+  },
+  {
+   "id": "sh_dfws4k",
+   "group": "SH",
+   "abbr": "东方4K",
+   "name": "东方卫视 4K",
+   "m3u": [
+    "东方卫视4K",
+    "东方卫视 4K",
+    "東方衛視4K",
+    "东方卫视超高清",
+    "东方4K"
+   ],
+   "sources": [
+    {
+     "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv1",
+   "group": "CCTV",
+   "abbr": "CCTV-1",
+   "name": "CCTV-1 综合",
+   "m3u": [
+    "CCTV-1 综合",
+    "CCTV-1",
+    "CCTV1",
+    "CCTV-1综合"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv1/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/19/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv2",
+   "group": "CCTV",
+   "abbr": "CCTV-2",
+   "name": "CCTV-2 财经",
+   "m3u": [
+    "CCTV-2 财经",
+    "CCTV-2",
+    "CCTV2",
+    "CCTV-2财经"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv2/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/20/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv3",
+   "group": "CCTV",
+   "abbr": "CCTV-3",
+   "name": "CCTV-3 综艺",
+   "m3u": [
+    "CCTV-3 综艺",
+    "CCTV-3",
+    "CCTV3",
+    "CCTV-3综艺"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv3/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/91/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv4",
+   "group": "CCTV",
+   "abbr": "CCTV-4",
+   "name": "CCTV-4 中文国际",
+   "m3u": [
+    "CCTV-4 中文国际",
+    "CCTV-4",
+    "CCTV4",
+    "CCTV-4中文国际"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv4/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv5",
+   "group": "CCTV",
+   "abbr": "CCTV-5",
+   "name": "CCTV-5 体育",
+   "m3u": [
+    "CCTV-5 体育",
+    "CCTV-5",
+    "CCTV5",
+    "CCTV-5体育"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv5/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/93/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv5plus",
+   "group": "CCTV",
+   "abbr": "CCTV-5+",
+   "name": "CCTV-5+ 体育赛事",
+   "m3u": [
+    "CCTV-5+ 体育赛事",
+    "CCTV-5+",
+    "CCTV5+",
+    "CCTV-5+体育赛事"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv5plus/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv6",
+   "group": "CCTV",
+   "abbr": "CCTV-6",
+   "name": "CCTV-6 电影",
+   "m3u": [
+    "CCTV-6 电影",
+    "CCTV-6",
+    "CCTV6",
+    "CCTV-6电影"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv6/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/94/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv7",
+   "group": "CCTV",
+   "abbr": "CCTV-7",
+   "name": "CCTV-7 国防军事",
+   "m3u": [
+    "CCTV-7 国防军事",
+    "CCTV-7",
+    "CCTV7",
+    "CCTV-7国防军事"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv7/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv8",
+   "group": "CCTV",
+   "abbr": "CCTV-8",
+   "name": "CCTV-8 电视剧",
+   "m3u": [
+    "CCTV-8 电视剧",
+    "CCTV-8",
+    "CCTV8",
+    "CCTV-8电视剧"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv8hd/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/96/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv9",
+   "group": "CCTV",
+   "abbr": "CCTV-9",
+   "name": "CCTV-9 纪录",
+   "m3u": [
+    "CCTV-9 纪录",
+    "CCTV-9",
+    "CCTV9",
+    "CCTV-9纪录"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv9hd/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/27/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv10",
+   "group": "CCTV",
+   "abbr": "CCTV-10",
+   "name": "CCTV-10 科教",
+   "m3u": [
+    "CCTV-10 科教",
+    "CCTV-10",
+    "CCTV10",
+    "CCTV-10科教"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv10hd/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/28/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv11",
+   "group": "CCTV",
+   "abbr": "CCTV-11",
+   "name": "CCTV-11 戏曲",
+   "m3u": [
+    "CCTV-11 戏曲",
+    "CCTV-11",
+    "CCTV11",
+    "CCTV-11戏曲"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv11/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/29/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv12",
+   "group": "CCTV",
+   "abbr": "CCTV-12",
+   "name": "CCTV-12 社会与法",
+   "m3u": [
+    "CCTV-12 社会与法",
+    "CCTV-12",
+    "CCTV12",
+    "CCTV-12社会与法"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv12/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/30/index.m3u8"
+    },
+    {
+     "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
+    }
+   ]
+  },
+  {
+   "id": "cctv13",
+   "group": "CCTV",
+   "abbr": "CCTV-13",
+   "name": "CCTV-13 新闻",
+   "m3u": [
+    "CCTV-13 新闻",
+    "CCTV-13",
+    "CCTV13",
+    "CCTV-13新闻"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv13/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/31/index.m3u8"
+    },
+    {
+     "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv15",
+   "group": "CCTV",
+   "abbr": "CCTV-15",
+   "name": "CCTV-15 音乐",
+   "m3u": [
+    "CCTV-15 音乐",
+    "CCTV-15",
+    "CCTV15",
+    "CCTV-15音乐"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv15/playlist.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv16",
+   "group": "CCTV",
+   "abbr": "CCTV-16",
+   "name": "CCTV-16 奥林匹克",
+   "m3u": [
+    "CCTV-16 奥林匹克",
+    "CCTV-16",
+    "CCTV16",
+    "CCTV-16奥林匹克"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv16/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/169/index.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "cctv17",
+   "group": "CCTV",
+   "abbr": "CCTV-17",
+   "name": "CCTV-17 农业农村",
+   "m3u": [
+    "CCTV-17 农业农村",
+    "CCTV-17",
+    "CCTV17",
+    "CCTV-17农业农村"
+   ],
+   "sources": [
+    {
+     "url": "http://50.7.38.210:8072/cctv17/playlist.m3u8"
+    },
+    {
+     "url": "http://gmxw.7766.org:808/hls/35/index.m3u8"
+    }
+   ]
+  }
+ ]
+}

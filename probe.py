@@ -139,8 +139,25 @@ def probe_all(channels):
 
     results = {}
     with cf.ThreadPoolExecutor(WORKERS) as ex:
-        for cid, i, s, ok, kind, detail in ex.map(run, jobs):
-            results.setdefault(cid, []).append((i, s, ok, kind, detail))
+        out = list(ex.map(run, jobs))
+    # Second confirmation pass for failed lines (after a short pause) to avoid
+    # dropping valid sources because of a transient timeout or CDN throttle.
+    failed = [j for j in out if not j[3]]
+    if failed:
+        time.sleep(1.5)
+        conf = {}
+        for cid, i, s, ok, kind, detail in failed:
+            ok2, kind2, detail2 = check(s, timeout=max(TIMEOUT, 10), retries=2)
+            if ok2:
+                conf[(cid, i)] = (ok2, kind2, detail2)
+        merged = []
+        for cid, i, s, ok, kind, detail in out:
+            if not ok and (cid, i) in conf:
+                ok, kind, detail = conf[(cid, i)]
+            merged.append((cid, i, s, ok, kind, detail))
+        out = merged
+    for cid, i, s, ok, kind, detail in out:
+        results.setdefault(cid, []).append((i, s, ok, kind, detail))
     return results
 
 

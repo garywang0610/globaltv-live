@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "updated": "2026-12-18",
  "channels": [
   {
@@ -723,10 +723,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/videolandzonghe/playlist.m3u8"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
    ]
   },

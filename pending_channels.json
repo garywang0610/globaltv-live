@@ -1,45 +1,11 @@
 {
-  "updated": "2026-12-18",
-  "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
-  "feeds": [
-    "https://iptv-org.github.io/iptv/countries/hk.m3u",
-    "https://iptv-org.github.io/iptv/languages/zho.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u"
-  ],
-  "channels": [
-    {
-      "id": "hk_viutv",
-      "group": "HK",
-      "abbr": "ViuTV",
-      "name": "ViuTV",
-      "m3u": ["ViuTV", "ViuTV 99", "ViuTV99", "viutv"],
-      "keywords": ["viutv", "viu tv", "viu tv 99", "viutv99", "viu99", "99台"],
-      "candidates": [
-        "https://cdn5.163189.xyz/163189/viu",
-        "https://cdn6.163189.xyz/163189/viu",
-        "https://fast.hidns.vip/163189/viu",
-        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
-        "https://cdn.hkdtmb.com/hls/99/index.m3u8",
-        "https://stream1.freetv.fun/ad77293b3968d9314a0a612d10a82fcd2617e3370c750355a5ff31cced30ca13.m3u8"
-      ]
-    },
-    {
-      "id": "hk_viutvsix",
-      "group": "HK",
-      "abbr": "ViuTVsix",
-      "name": "ViuTVsix",
-      "m3u": ["ViuTVsix", "ViuTV6", "ViuTV six", "viutvsix"],
-      "keywords": ["viutvsix", "viu tv six", "viutv six", "viutv6", "viutv 6", "viu six", "viu6", "96台"],
-      "candidates": [
-        "https://cdn5.163189.xyz/163189/viu6",
-        "https://cdn6.163189.xyz/163189/viu6",
-        "https://fast.hidns.vip/163189/viu6",
-        "http://php.jdshipin.com/PLTV/iptv.php?id=viutv2",
-        "http://cdn.hkdtmb.com/hls/96/index.m3u8",
-        "https://stream1.freetv.fun/1a7fde3e70bcb4a1190775d117fd0b40eb3beb97588b4db2afffb8d819b3cdec.m3u8"
-      ]
-    }
-  ]
+ "updated": "2026-12-18",
+ "feeds": [
+  "https://iptv-org.github.io/iptv/countries/hk.m3u",
+  "https://iptv-org.github.io/iptv/languages/zho.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u"
+ ],
+ "channels": []
 }

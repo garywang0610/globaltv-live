@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "updated": "2026-12-18",
  "channels": [
   {
@@ -279,10 +279,6 @@
     {
      "url": "https://fast.hidns.vip/163189/now",
      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    },
-    {
-     "url": "https://cdn5.163189.xyz/163189/now",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
    ]
   },
@@ -354,6 +350,46 @@
    ]
   },
   {
+   "id": "hk_viutv",
+   "group": "HK",
+   "abbr": "ViuTV",
+   "name": "ViuTV",
+   "m3u": [
+    "ViuTV",
+    "ViuTV 99",
+    "ViuTV99",
+    "viutv"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/viu"
+    },
+    {
+     "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv"
+    }
+   ]
+  },
+  {
+   "id": "hk_viutvsix",
+   "group": "HK",
+   "abbr": "ViuTVsix",
+   "name": "ViuTVsix",
+   "m3u": [
+    "ViuTVsix",
+    "ViuTV6",
+    "ViuTV six",
+    "viutvsix"
+   ],
+   "sources": [
+    {
+     "url": "https://cdn5.163189.xyz/163189/viu6"
+    },
+    {
+     "url": "http://php.jdshipin.com/PLTV/iptv.php?id=viutv2"
+    }
+   ]
+  },
+  {
    "id": "tw_ttvnews",
    "group": "TW",
    "abbr": "台视新闻",
@@ -389,9 +425,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -455,9 +488,6 @@
      "url": "http://38.64.72.148/hls/modn/list/2013/playlist.m3u8",
      "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
      "ref": "http://38.64.72.148/"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1180.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -750,9 +780,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ctient/playlist.m3u8"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1023.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -769,9 +796,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ctizhonghe/playlist.m3u8"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -882,9 +906,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/badadrama/playlist.m3u8"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -920,9 +941,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/badafirst/playlist.m3u8"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -1083,13 +1101,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1049.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
    ]
   },
@@ -1177,9 +1188,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     },
     {
      "url": "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8",
@@ -1272,9 +1280,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105"
-    },
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1018.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -2112,9 +2117,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/cctv5/playlist.m3u8"
-    },
-    {
-     "url": "http://gmxw.7766.org:808/hls/93/index.m3u8"
     }
    ]
   },
@@ -2206,9 +2208,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/cctv9hd/playlist.m3u8"
-    },
-    {
-     "url": "http://gmxw.7766.org:808/hls/27/index.m3u8"
     }
    ]
   },

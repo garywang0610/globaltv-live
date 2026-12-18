@@ -1,33 +1,76 @@
 {
- "updated_at": "2026-12-18 13:55:54 +0800",
- "version": 9,
- "channels": 125,
- "lines": 203,
- "removed_this_run": 4,
- "stale_all_failed": [
-  "tw_ctvjingcai"
- ],
- "pending_restored": 0,
+ "updated_at": "2026-12-18 06:00:46 +0000",
+ "version": 10,
+ "channels": 127,
+ "lines": 194,
+ "removed_this_run": 13,
+ "stale_all_failed": [],
+ "pending_restored": 2,
  "changed": true,
  "removed": [
   {
-   "channel": "tw_vlmovie",
-   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1183.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "channel": "hk_now",
+   "url": "https://cdn5.163189.xyz/163189/now",
+   "detail": "HTTP404"
+  },
+  {
+   "channel": "tw_ttv",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
    "detail": "TimeoutError:The read operation timed out"
   },
   {
-   "channel": "tw_lstime",
-   "url": "https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8",
+   "channel": "tw_ebcsuper",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1180.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_ctient",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1023.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_ctizonghe",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_gmmdrama",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_gmmfirst",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_cts",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1049.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "TimeoutError:The read operation timed out"
+  },
+  {
+   "channel": "tw_cts",
+   "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8",
    "detail": "HTTP502"
   },
   {
-   "channel": "tw_ctvjingcai",
-   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "channel": "tw_ftv",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
    "detail": "TimeoutError:The read operation timed out"
   },
   {
-   "channel": "cctv15",
-   "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
+   "channel": "tw_tvbsent",
+   "url": "https://cc.qquu.bid/nas2-hotel/stream/live1018.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL",
+   "detail": "HTTP502"
+  },
+  {
+   "channel": "cctv5",
+   "url": "http://gmxw.7766.org:808/hls/93/index.m3u8",
+   "detail": "HTTP404"
+  },
+  {
+   "channel": "cctv9",
+   "url": "http://gmxw.7766.org:808/hls/27/index.m3u8",
    "detail": "HTTP404"
   }
  ]

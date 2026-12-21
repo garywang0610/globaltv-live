@@ -1,45 +1,183 @@
 {
-  "updated": "2026-12-18",
-  "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
-  "feeds": [
-    "https://iptv-org.github.io/iptv/countries/hk.m3u",
-    "https://iptv-org.github.io/iptv/languages/zho.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u"
-  ],
-  "channels": [
-    {
-      "id": "hk_viutv",
-      "group": "HK",
-      "abbr": "ViuTV",
-      "name": "ViuTV",
-      "m3u": ["ViuTV", "ViuTV 99", "ViuTV99", "viutv"],
-      "keywords": ["viutv", "viu tv", "viu tv 99", "viutv99", "viu99", "99台"],
-      "candidates": [
-        "https://cdn5.163189.xyz/163189/viu",
-        "https://cdn6.163189.xyz/163189/viu",
-        "https://fast.hidns.vip/163189/viu",
-        "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
-        "https://cdn.hkdtmb.com/hls/99/index.m3u8",
-        "https://stream1.freetv.fun/ad77293b3968d9314a0a612d10a82fcd2617e3370c750355a5ff31cced30ca13.m3u8"
-      ]
-    },
-    {
-      "id": "hk_viutvsix",
-      "group": "HK",
-      "abbr": "ViuTVsix",
-      "name": "ViuTVsix",
-      "m3u": ["ViuTVsix", "ViuTV6", "ViuTV six", "viutvsix"],
-      "keywords": ["viutvsix", "viu tv six", "viutv six", "viutv6", "viutv 6", "viu six", "viu6", "96台"],
-      "candidates": [
-        "https://cdn5.163189.xyz/163189/viu6",
-        "https://cdn6.163189.xyz/163189/viu6",
-        "https://fast.hidns.vip/163189/viu6",
-        "http://php.jdshipin.com/PLTV/iptv.php?id=viutv2",
-        "http://cdn.hkdtmb.com/hls/96/index.m3u8",
-        "https://stream1.freetv.fun/1a7fde3e70bcb4a1190775d117fd0b40eb3beb97588b4db2afffb8d819b3cdec.m3u8"
-      ]
-    }
-  ]
+ "updated": "2026-12-18",
+ "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
+ "feeds": [
+  "https://iptv-org.github.io/iptv/countries/hk.m3u",
+  "https://iptv-org.github.io/iptv/languages/zho.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u"
+ ],
+ "channels": [
+  {
+   "id": "hk_viutvsix",
+   "group": "HK",
+   "abbr": "ViuTVsix",
+   "name": "ViuTVsix",
+   "m3u": [
+    "ViuTVsix",
+    "ViuTV6",
+    "ViuTV six",
+    "viutvsix"
+   ],
+   "keywords": [
+    "viutvsix",
+    "viu tv six",
+    "viutv six",
+    "viutv6",
+    "viutv 6",
+    "viu six",
+    "viu6",
+    "96台"
+   ],
+   "candidates": [
+    "https://cdn5.163189.xyz/163189/viu6",
+    "https://cdn6.163189.xyz/163189/viu6",
+    "https://fast.hidns.vip/163189/viu6",
+    "http://php.jdshipin.com/PLTV/iptv.php?id=viutv2",
+    "http://cdn.hkdtmb.com/hls/96/index.m3u8",
+    "https://stream1.freetv.fun/1a7fde3e70bcb4a1190775d117fd0b40eb3beb97588b4db2afffb8d819b3cdec.m3u8"
+   ]
+  },
+  {
+   "id": "hk_hoy76",
+   "group": "HK",
+   "abbr": "HOY76",
+   "name": "HOY 76",
+   "m3u": [
+    "HOY 76"
+   ],
+   "keywords": [
+    "hk_hoy76",
+    "hoy 76",
+    "hoy76"
+   ],
+   "candidates": [
+    "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8",
+    "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8",
+    "https://hoytv-live-stream.hoy.tv/ch76/index.m3u8"
+   ]
+  },
+  {
+   "id": "hk_tvbent",
+   "group": "HK",
+   "abbr": "TVB娱闻",
+   "name": "TVB 娱乐新闻台",
+   "m3u": [
+    "香港-TVB娱乐新闻台"
+   ],
+   "keywords": [
+    "hk_tvbent",
+    "tvb 娱乐新闻台",
+    "tvb娱闻",
+    "香港-tvb娱乐新闻台"
+   ],
+   "candidates": [
+    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
+    "http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw",
+    "https://cdn5.163189.xyz/163189/tvbylxw",
+    "https://cdn5.163189.xyz/163189/ylxw"
+   ]
+  },
+  {
+   "id": "tw_jtmovie",
+   "group": "TW",
+   "abbr": "靖天电影",
+   "name": "靖天电影台",
+   "m3u": [
+    "靖天映画",
+    "靖天电影",
+    "靖天电影台"
+   ],
+   "keywords": [
+    "tw_jtmovie",
+    "靖天电影台",
+    "靖天电影",
+    "靖天映画"
+   ],
+   "candidates": [
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
+    "http://50.7.161.82:8278/streams/d/Celestial2/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "tw_setnews",
+   "group": "TW",
+   "abbr": "三立新闻",
+   "name": "三立新闻台",
+   "m3u": [
+    "三立新闻",
+    "三立新聞HD",
+    "三立新闻台"
+   ],
+   "keywords": [
+    "tw_setnews",
+    "三立新闻台",
+    "三立新闻",
+    "三立新聞hd"
+   ],
+   "candidates": [
+    "https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+   ]
+  },
+  {
+   "id": "tw_ctsnews",
+   "group": "TW",
+   "abbr": "华视新闻",
+   "name": "华视新闻资讯台",
+   "m3u": [
+    "华视新闻资讯",
+    "華視新聞資訊HD",
+    "华视新闻"
+   ],
+   "keywords": [
+    "tw_ctsnews",
+    "华视新闻资讯台",
+    "华视新闻",
+    "华视新闻资讯",
+    "華視新聞資訊hd"
+   ],
+   "candidates": [
+    "https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+   ]
+  },
+  {
+   "id": "tw_ctvjingcai",
+   "group": "TW",
+   "abbr": "中视菁采",
+   "name": "中视菁采台",
+   "m3u": [
+    "中视菁采",
+    "中視菁采HD"
+   ],
+   "keywords": [
+    "tw_ctvjingcai",
+    "中视菁采台",
+    "中视菁采",
+    "中視菁采hd"
+   ],
+   "candidates": [
+    "https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+   ]
+  },
+  {
+   "id": "tw_ftvfirst",
+   "group": "TW",
+   "abbr": "民视第一",
+   "name": "民视第一台",
+   "m3u": [
+    "民视第一",
+    "民視第一"
+   ],
+   "keywords": [
+    "tw_ftvfirst",
+    "民视第一台",
+    "民视第一",
+    "民視第一"
+   ],
+   "candidates": [
+    "https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
+   ]
+  }
+ ]
 }

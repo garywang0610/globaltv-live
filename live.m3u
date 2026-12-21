@@ -1,15 +1,23 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-21 14:06 +0800  125 个频道
+# 全球电视直播 自动测活更新: 2026-12-21 15:05 +0800  119 个频道
+#EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
+http://120.234.44.98:18180/TV00000000000000000032@HHZT
+#EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
+http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn5.163189.xyz/163189/mzt
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
+http://120.234.44.98:18180/TV00000000000000000035@HHZT
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+ |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/tvbp
 #EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+
 https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="hk_tvbnews" group-title="HK",互动新闻台
+http://120.234.44.98:18180/TV00000000000000000034@HHZT
 #EXTINF:-1 tvg-id="hk_tvbnews" group-title="HK",互动新闻台
 http://50.7.38.210:8072/inews_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="hk_rthk31" group-title="HK",港台31 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -28,18 +36,18 @@ https://fast.hidns.vip/163189/rthk32
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
 #EXTINF:-1 tvg-id="hk_rthk34" group-title="HK",港台34 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
-#EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+#EXTINF:-1 tvg-id="hk_viutv" group-title="HK",viutv
+http://120.234.44.98:18180/TV00000000000000000037@HHZT
 #EXTINF:-1 tvg-id="hk_hoy77" group-title="HK",HOY TV 77
 https://cdn5.163189.xyz/163189/hoy
 #EXTINF:-1 tvg-id="hk_hoy78" group-title="HK",HOY Infotainment |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/hoy78
 #EXTINF:-1 tvg-id="hk_hoy78" group-title="HK",HOY Infotainment |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://fast.hidns.vip/163189/hoy78
-#EXTINF:-1 tvg-id="hk_millennium" group-title="HK",千禧 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="hk_millennium" group-title="HK",千禧
 https://cdn5.163189.xyz/163189/tvbc
-#EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="hk_millennium" group-title="HK",千禧
+https://cdn3.indevs.in/stream/live/tvbc/
 #EXTINF:-1 tvg-id="hk_now" group-title="HK",NOW |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-id="hk_phoenix_cn" group-title="HK",鳯凰衛視
@@ -94,8 +102,6 @@ https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 https://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1 tvg-id="tw_lhmovie" group-title="TW",龍華電影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/lhdy
-#EXTINF:-1 tvg-id="tw_jtmovie" group-title="TW",靖天電影 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 #EXTINF:-1 tvg-id="tw_celestialc" group-title="TW",天映經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 #EXTINF:-1 tvg-id="tw_celestial" group-title="TW",天映 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -116,8 +122,6 @@ http://50.7.38.210:8072/ctient/playlist.m3u8
 http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻
 http://50.7.38.210:8072/ctinews/playlist.m3u8
-#EXTINF:-1 tvg-id="tw_setnews" group-title="TW",三立新闻台
-https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="tw_settw" group-title="TW",三立台湾
 http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
@@ -158,30 +162,20 @@ https://cdn5.163189.xyz/163189/lhrh
 http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
 #EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视
 http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
-#EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
-#EXTINF:-1 tvg-id="tw_ctsnews" group-title="TW",华视新闻资讯台
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
 http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
 #EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
 http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true
 #EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
 http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="tw_ctvjingcai" group-title="TW",中視菁采
-https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
 http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
-#EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ftvvariety" group-title="TW",民视综艺 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
 #EXTINF:-1 tvg-id="tw_ftvdrama" group-title="TW",民视影剧 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-id="tw_ftvtaiwan" group-title="TW",民视台湾台
 http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="tw_ftvfirst" group-title="TW",民視第一台
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-id="tw_tvbsent" group-title="TW",欢乐台
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
 #EXTINF:-1 tvg-id="tw_ebczonghe" group-title="TW",东森综合台

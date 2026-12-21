@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "updated": "2026-12-21",
  "channels": [
   {
@@ -13,6 +13,12 @@
     "翡翠"
    ],
    "sources": [
+    {
+     "url": "http://120.234.44.98:18180/TV00000000000000000032@HHZT"
+    },
+    {
+     "url": "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0"
+    },
     {
      "url": "https://cdn3.indevs.in/stream/tvb/fct/"
     }
@@ -29,8 +35,10 @@
    ],
    "sources": [
     {
-     "url": "https://cdn5.163189.xyz/163189/mzt",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "http://120.234.44.98:18180/TV00000000000000000035@HHZT"
+    },
+    {
+     "url": "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
      "url": "https://cdn3.indevs.in/stream/tvb/mzt/"
@@ -72,6 +80,9 @@
     "互动新闻台"
    ],
    "sources": [
+    {
+     "url": "http://120.234.44.98:18180/TV00000000000000000034@HHZT"
+    },
     {
      "url": "http://50.7.38.210:8072/inews_twn/playlist.m3u8"
     }
@@ -168,19 +179,19 @@
    ]
   },
   {
-   "id": "hk_hoy76",
+   "id": "hk_viutv",
    "group": "HK",
-   "abbr": "HOY76",
-   "name": "HOY 76",
+   "abbr": "ViuTV",
+   "name": "ViuTV",
    "m3u": [
-    "HOY 76",
-    "HOY76",
-    "HOY TV 76"
+    "ViuTV",
+    "ViuTV 99",
+    "ViuTV99",
+    "viutv"
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "http://120.234.44.98:18180/TV00000000000000000037@HHZT"
     }
    ]
   },
@@ -238,27 +249,10 @@
    ],
    "sources": [
     {
-     "url": "https://cdn5.163189.xyz/163189/tvbc",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-   ]
-  },
-  {
-   "id": "hk_tvbent",
-   "group": "HK",
-   "abbr": "TVB娱闻",
-   "name": "TVB 娱乐新闻台",
-   "m3u": [
-    "香港-TVB娱乐新闻台",
-    "TVB娱乐新闻台",
-    "TVB 娱乐新闻台",
-    "TVB娛樂新聞台",
-    "TVB娱闻"
-   ],
-   "sources": [
+     "url": "https://cdn5.163189.xyz/163189/tvbc"
+    },
     {
-     "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://cdn3.indevs.in/stream/live/tvbc/"
     }
    ]
   },
@@ -577,24 +571,6 @@
    ]
   },
   {
-   "id": "tw_jtmovie",
-   "group": "TW",
-   "abbr": "靖天电影",
-   "name": "靖天电影台",
-   "m3u": [
-    "靖天映画",
-    "靖天电影",
-    "靖天电影台",
-    "靖天電影"
-   ],
-   "sources": [
-    {
-     "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-   ]
-  },
-  {
    "id": "tw_celestialc",
    "group": "TW",
    "abbr": "天映经典",
@@ -742,22 +718,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ctinews/playlist.m3u8"
-    }
-   ]
-  },
-  {
-   "id": "tw_setnews",
-   "group": "TW",
-   "abbr": "三立新闻",
-   "name": "三立新闻台",
-   "m3u": [
-    "三立新闻",
-    "三立新聞HD",
-    "三立新闻台"
-   ],
-   "sources": [
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1016.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -1015,27 +975,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-   ]
-  },
-  {
-   "id": "tw_ctsnews",
-   "group": "TW",
-   "abbr": "华视新闻",
-   "name": "华视新闻资讯台",
-   "m3u": [
-    "华视新闻资讯",
-    "華視新聞資訊HD",
-    "华视新闻",
-    "华视新闻资讯台"
-   ],
-   "sources": [
-    {
-     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },
@@ -1075,23 +1014,6 @@
    ]
   },
   {
-   "id": "tw_ctvjingcai",
-   "group": "TW",
-   "abbr": "中视菁采",
-   "name": "中视菁采台",
-   "m3u": [
-    "中视菁采",
-    "中視菁采HD",
-    "中视菁采台",
-    "中視菁采"
-   ],
-   "sources": [
-    {
-     "url": "https://cc.qquu.bid/nas2-hotel/stream/live1235.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
-    }
-   ]
-  },
-  {
    "id": "tw_ftv",
    "group": "TW",
    "abbr": "民视",
@@ -1103,10 +1025,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
    ]
   },
@@ -1157,23 +1075,6 @@
    "sources": [
     {
      "url": "http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8"
-    }
-   ]
-  },
-  {
-   "id": "tw_ftvfirst",
-   "group": "TW",
-   "abbr": "民视第一",
-   "name": "民视第一台",
-   "m3u": [
-    "民视第一",
-    "民視第一",
-    "民视第一台",
-    "民視第一台"
-   ],
-   "sources": [
-    {
-     "url": "https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
     }
    ]
   },

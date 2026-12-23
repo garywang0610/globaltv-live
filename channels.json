@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "updated": "2026-12-23",
  "channels": [
   {
@@ -362,12 +362,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4"
-    },
-    {
-     "url": "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
-     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
-     "ref": "http://38.64.72.148/"
+     "url": "https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8"
     }
    ]
   },
@@ -397,12 +392,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b"
-    },
-    {
-     "url": "http://38.64.72.148/hls/modn/list/4012/playlist.m3u8",
-     "ua": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
-     "ref": "http://38.64.72.148/"
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8"
     }
    ]
   },
@@ -420,10 +410,10 @@
    ],
    "sources": [
     {
-     "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8"
     },
     {
-     "url": "http://50.7.38.210:8072/Tvbasia/playlist.m3u8"
+     "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8"
     }
    ]
   },
@@ -516,11 +506,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8"
     }
    ]
   },
@@ -536,11 +522,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8"
     }
    ]
   },
@@ -556,11 +538,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/videolandmovie/playlist.m3u8"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
     }
    ]
   },
@@ -599,8 +577,7 @@
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
     }
    ]
   },
@@ -653,7 +630,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2"
+     "url": "https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8"
     }
    ]
   },
@@ -669,7 +646,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d"
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8"
     }
    ]
   },
@@ -685,7 +662,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/videolandzonghe/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8"
     }
    ]
   },
@@ -701,7 +678,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctient/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8"
     }
    ]
   },
@@ -717,7 +694,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctizhonghe/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8"
     }
    ]
   },
@@ -733,7 +710,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctinews/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8"
     }
    ]
   },
@@ -749,7 +726,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8"
     }
    ]
   },
@@ -781,7 +758,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8"
     }
    ]
   },
@@ -797,7 +774,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/badadrama/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8"
     }
    ]
   },
@@ -813,7 +790,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13"
+     "url": "https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8"
     }
    ]
   },
@@ -890,8 +867,10 @@
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://cdn5.163189.xyz/163189/lhkt"
+    },
+    {
+     "url": "https://8.fast.hidns.vip/163189/lhkt"
     }
    ]
   },
@@ -971,7 +950,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed"
+     "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8"
     }
    ]
   },
@@ -986,7 +965,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81"
+     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8"
     }
    ]
   },
@@ -1002,7 +981,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e"
+     "url": "https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8"
     }
    ]
   },
@@ -1018,7 +997,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8"
     }
    ]
   },
@@ -1033,7 +1012,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8"
     }
    ]
   },
@@ -1066,8 +1045,7 @@
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8"
     }
    ]
   },
@@ -1083,7 +1061,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8"
     }
    ]
   },
@@ -1101,7 +1079,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105"
+     "url": "https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8"
     }
    ]
   },
@@ -1117,7 +1095,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f"
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8"
     }
    ]
   },
@@ -1133,7 +1111,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef"
+     "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8"
     }
    ]
   },
@@ -1182,7 +1160,7 @@
    ],
    "sources": [
     {
-     "url": "http://50.7.38.210:8072/feifannews_twn/playlist.m3u8"
+     "url": "https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8"
     }
    ]
   },

@@ -138,6 +138,28 @@
    "candidates": [
     "https://cc.qquu.bid/nas2-wireless/alt-stream/live1103.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
    ]
+  },
+  {
+   "id": "hk_tvbent",
+   "group": "HK",
+   "abbr": "TVB娱闻",
+   "name": "TVB 娱乐新闻台",
+   "m3u": [
+    "香港-TVB娱乐新闻台",
+    "TVB 娱乐新闻台",
+    "TVB娱乐新闻台"
+   ],
+   "keywords": [
+    "tvbent",
+    "tvb entertainment news",
+    "tvb娛樂新聞",
+    "tvb娱乐新闻"
+   ],
+   "candidates": [
+    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
+    "https://stream1.freetv.fun/c869f13d7c9eed034a5c88d48a7712e1f291271efc3b4fd5f3465ba8cbdd6a17.ctv",
+    "http://php.jdshipin.com/smt.php?id=Tvbentertainment"
+   ]
   }
  ]
 }

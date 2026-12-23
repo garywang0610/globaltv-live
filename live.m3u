@@ -1,17 +1,17 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-23 11:17 +0800  121 个频道
+# 全球电视直播 自动测活更新: 2026-12-23 11:56 +0800  120 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
-http://120.234.44.98:18180/TV00000000000000000032@HHZT
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
-https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
-http://120.234.44.98:18180/TV00000000000000000035@HHZT
-#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
-http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+https://cdn5.163189.xyz/163189/fct4k
 #EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
 https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
+https://cdn5.163189.xyz/163189/mzt
+#EXTINF:-1 tvg-id="hk_pearl" group-title="HK",明珠
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+ |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/tvbp
 #EXTINF:-1 tvg-id="hk_tvbplus" group-title="HK",TVB+
@@ -60,8 +60,6 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻
-https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
 http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/

@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "updated": "2026-12-23",
  "channels": [
   {
@@ -14,13 +14,13 @@
    ],
    "sources": [
     {
-     "url": "http://120.234.44.98:18180/TV00000000000000000032@HHZT"
+     "url": "https://cdn3.indevs.in/stream/tvb/fct/"
     },
     {
      "url": "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
-     "url": "https://cdn3.indevs.in/stream/tvb/fct/"
+     "url": "https://cdn5.163189.xyz/163189/fct4k"
     }
    ]
   },
@@ -35,13 +35,13 @@
    ],
    "sources": [
     {
-     "url": "http://120.234.44.98:18180/TV00000000000000000035@HHZT"
+     "url": "https://cdn3.indevs.in/stream/tvb/mzt/"
+    },
+    {
+     "url": "https://cdn5.163189.xyz/163189/mzt"
     },
     {
      "url": "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
-    },
-    {
-     "url": "https://cdn3.indevs.in/stream/tvb/mzt/"
     }
    ]
   },
@@ -346,24 +346,6 @@
    "sources": [
     {
      "url": "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8"
-    }
-   ]
-  },
-  {
-   "id": "hk_tvbent",
-   "group": "HK",
-   "abbr": "TVB娱闻",
-   "name": "TVB 娱乐新闻台",
-   "m3u": [
-    "香港-TVB娱乐新闻台",
-    "TVB娱乐新闻台",
-    "TVB 娱乐新闻台",
-    "TVB娛樂新聞台",
-    "TVB娱闻"
-   ],
-   "sources": [
-    {
-     "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
     }
    ]
   },

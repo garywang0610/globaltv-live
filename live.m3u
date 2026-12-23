@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-23 11:56 +0800  120 个频道
+# 全球电视直播 自动测活更新: 2026-12-23 15:33 +0800  120 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -61,19 +61,15 @@ https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
-http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
-#EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
-http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttv" group-title="TW",台视
 http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 #EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台
-http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
-#EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
-http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
+https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
 #EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
 http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
-#EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
-http://50.7.38.210:8072/Tvbasia/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_ebcsuper" group-title="TW",東森超視HD |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
 http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_ebcamerica" group-title="TW",东森美洲
@@ -89,22 +85,16 @@ http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 #EXTINF:-1 tvg-id="tw_bltv" group-title="TW",生命
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 #EXTINF:-1 tvg-id="tw_ebcmovie" group-title="TW",东森电影台
-http://50.7.38.210:8072/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=1917ff051dd5221acc839c32956b0171
-#EXTINF:-1 tvg-id="tw_ebcmovie" group-title="TW",东森电影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 #EXTINF:-1 tvg-id="tw_ebcworld" group-title="TW",东森洋片台
-http://50.7.38.210:8072/ettvwestern/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1 tvg-id="tw_ebcworld" group-title="TW",东森洋片台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
 #EXTINF:-1 tvg-id="tw_vlmovie" group-title="TW",纬来电影台
-http://50.7.38.210:8072/videolandmovie/playlist.m3u8
-#EXTINF:-1 tvg-id="tw_vlmovie" group-title="TW",纬来电影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-id="tw_lhmovie" group-title="TW",龍華電影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1 tvg-id="tw_lhmovie" group-title="TW",龍華電影台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/lhdy
-#EXTINF:-1 tvg-id="tw_celestialc" group-title="TW",天映經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="tw_celestialc" group-title="TW",天映經典台
 https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 #EXTINF:-1 tvg-id="tw_celestial" group-title="TW",天映 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/typd2
@@ -113,27 +103,27 @@ http://50.7.38.210:8072/Celestial/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_hollywood" group-title="TW",好莱坞
 http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-id="tw_lstime" group-title="TW",龙祥时代
-http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
+https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 #EXTINF:-1 tvg-id="tw_vlyule" group-title="TW",纬来育乐台
-http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d
+https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
 #EXTINF:-1 tvg-id="tw_vlzonghe" group-title="TW",纬来综合台
-http://50.7.38.210:8072/videolandzonghe/playlist.m3u8
+https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="tw_ctient" group-title="TW",中天娱乐台
-http://50.7.38.210:8072/ctient/playlist.m3u8
+https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 #EXTINF:-1 tvg-id="tw_ctizonghe" group-title="TW",中天综合台
-http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻
-http://50.7.38.210:8072/ctinews/playlist.m3u8
+https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_settw" group-title="TW",三立台湾
-http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
 http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
 #EXTINF:-1 tvg-id="tw_setinews" group-title="TW",iNEWS
-http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
+https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 #EXTINF:-1 tvg-id="tw_gmmdrama" group-title="TW",八大戏剧台
-http://50.7.38.210:8072/badadrama/playlist.m3u8
+https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 #EXTINF:-1 tvg-id="tw_gmmzonghe" group-title="TW",八大综合台
-http://50.7.38.210:8072/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="tw_gmmfirst" group-title="TW",八大第一
 http://50.7.38.210:8072/badafirst/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_lhdrama" group-title="TW",龍華戲劇台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -144,8 +134,10 @@ https://8.fast.hidns.vip/163189/lhxj
 https://8.fast.hidns.vip/163189/lhox
 #EXTINF:-1 tvg-id="tw_lhidol" group-title="TW",龍華偶像台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/lhox
-#EXTINF:-1 tvg-id="tw_lhcartoon" group-title="TW",龍華卡通台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+#EXTINF:-1 tvg-id="tw_lhcartoon" group-title="TW",龍華卡通台
+https://cdn5.163189.xyz/163189/lhkt
+#EXTINF:-1 tvg-id="tw_lhcartoon" group-title="TW",龍華卡通台
+https://8.fast.hidns.vip/163189/lhkt
 #EXTINF:-1 tvg-id="tw_lhclassic" group-title="TW",龍華經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/lhjd
 #EXTINF:-1 tvg-id="tw_lhclassic" group-title="TW",龍華經典台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -159,33 +151,33 @@ https://8.fast.hidns.vip/163189/lhrh
 #EXTINF:-1 tvg-id="tw_lhkorea" group-title="TW",龍華日韓台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn5.163189.xyz/163189/lhrh
 #EXTINF:-1 tvg-id="tw_pts" group-title="TW",公视
-http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
+https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视
-http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
-http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
+https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
-http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
+https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
-http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ftvvariety" group-title="TW",民视综艺 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
-#EXTINF:-1 tvg-id="tw_ftvdrama" group-title="TW",民视影剧 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="tw_ftvdrama" group-title="TW",民视影剧
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-id="tw_ftvtaiwan" group-title="TW",民视台湾台
-http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="tw_tvbsent" group-title="TW",欢乐台
-http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
+https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
 #EXTINF:-1 tvg-id="tw_ebczonghe" group-title="TW",东森综合台
-http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=m65c4e525f24617101171&ct=17874&tsum=663db593cfeefc92ce4b5d7461988f3f
+https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="tw_ebcnews" group-title="TW",东森新闻
-http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
+https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ebcdrama" group-title="TW",东森戏剧台
 http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=21e68f0ed10b80837d69f731f8f7b6f0
 #EXTINF:-1 tvg-id="tw_jet" group-title="TW",JET
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
 #EXTINF:-1 tvg-id="tw_ftvnews2" group-title="TW",非凡新聞台
-http://50.7.38.210:8072/feifannews_twn/playlist.m3u8
+https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld

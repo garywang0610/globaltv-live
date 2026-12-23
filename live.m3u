@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-21 15:05 +0800  119 个频道
+# 全球电视直播 自动测活更新: 2026-12-23 11:17 +0800  121 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 http://120.234.44.98:18180/TV00000000000000000032@HHZT
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -58,6 +58,10 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 #EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+#EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
+https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+#EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
 http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台 |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
@@ -126,8 +130,6 @@ http://50.7.38.210:8072/ctinews/playlist.m3u8
 http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
 http://50.7.38.210:8072/sanlidouhui_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=2c0d60d8f77bb34a41a164142275f92a&st2=1607353323&ss=43c885aa8ccfd39765ccca8fc967ee5f
-#EXTINF:-1 tvg-id="tw_setinews" group-title="TW",iNEWS |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://220.135.64.124:5050/iNEWS/index.m3u8?proxy=true
 #EXTINF:-1 tvg-id="tw_setinews" group-title="TW",iNEWS
 http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_gmmdrama" group-title="TW",八大戏剧台
@@ -164,8 +166,6 @@ http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum
 http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
 #EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
 http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
-#EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
-http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true
 #EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
 http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
@@ -284,8 +284,6 @@ http://50.7.38.210:8072/cctv1/playlist.m3u8
 http://gmxw.7766.org:808/hls/19/index.m3u8
 #EXTINF:-1 tvg-id="cctv2" group-title="CCTV",CCTV-2财经
 http://50.7.38.210:8072/cctv2/playlist.m3u8
-#EXTINF:-1 tvg-id="cctv2" group-title="CCTV",CCTV-2财经
-http://gmxw.7766.org:808/hls/20/index.m3u8
 #EXTINF:-1 tvg-id="cctv3" group-title="CCTV",CCTV-3综艺
 http://gmxw.7766.org:808/hls/91/index.m3u8
 #EXTINF:-1 tvg-id="cctv4" group-title="CCTV",CCTV-4中文国际

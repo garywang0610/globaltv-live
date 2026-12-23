@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
  "feeds": [
   "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -37,46 +37,6 @@
     "http://php.jdshipin.com/PLTV/iptv.php?id=viutv2",
     "http://cdn.hkdtmb.com/hls/96/index.m3u8",
     "https://stream1.freetv.fun/1a7fde3e70bcb4a1190775d117fd0b40eb3beb97588b4db2afffb8d819b3cdec.m3u8"
-   ]
-  },
-  {
-   "id": "hk_hoy76",
-   "group": "HK",
-   "abbr": "HOY76",
-   "name": "HOY 76",
-   "m3u": [
-    "HOY 76"
-   ],
-   "keywords": [
-    "hk_hoy76",
-    "hoy 76",
-    "hoy76"
-   ],
-   "candidates": [
-    "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8",
-    "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8",
-    "https://hoytv-live-stream.hoy.tv/ch76/index.m3u8"
-   ]
-  },
-  {
-   "id": "hk_tvbent",
-   "group": "HK",
-   "abbr": "TVB娱闻",
-   "name": "TVB 娱乐新闻台",
-   "m3u": [
-    "香港-TVB娱乐新闻台"
-   ],
-   "keywords": [
-    "hk_tvbent",
-    "tvb 娱乐新闻台",
-    "tvb娱闻",
-    "香港-tvb娱乐新闻台"
-   ],
-   "candidates": [
-    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
-    "http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw",
-    "https://cdn5.163189.xyz/163189/tvbylxw",
-    "https://cdn5.163189.xyz/163189/ylxw"
    ]
   },
   {

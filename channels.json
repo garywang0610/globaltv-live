@@ -1,6 +1,6 @@
 {
- "version": 17,
- "updated": "2026-12-23",
+ "version": 18,
+ "updated": "2026-12-24",
  "channels": [
   {
    "id": "hk_jade",
@@ -350,6 +350,41 @@
    ]
   },
   {
+   "id": "hk_viutvsix",
+   "group": "HK",
+   "abbr": "ViuTVsix",
+   "name": "ViuTVsix",
+   "m3u": [
+    "ViuTVsix",
+    "ViuTV6",
+    "ViuTV six",
+    "viutvsix"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/VklVVFY2.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "hk_tvbent",
+   "group": "HK",
+   "abbr": "TVB娱闻",
+   "name": "TVB 娱乐新闻台",
+   "m3u": [
+    "香港-TVB娱乐新闻台",
+    "TVB 娱乐新闻台",
+    "TVB娱乐新闻台",
+    "TVB娛樂新聞台",
+    "TVB娱闻"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
+    }
+   ]
+  },
+  {
    "id": "tw_ttvnews",
    "group": "TW",
    "abbr": "台视新闻",
@@ -409,9 +444,6 @@
     "TVBS"
    ],
    "sources": [
-    {
-     "url": "https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8"
-    },
     {
      "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8"
     }
@@ -1161,6 +1193,56 @@
    "sources": [
     {
      "url": "https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_jtmovie",
+   "group": "TW",
+   "abbr": "靖天电影",
+   "name": "靖天电影台",
+   "m3u": [
+    "靖天映画",
+    "靖天电影",
+    "靖天电影台",
+    "靖天電影"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_setnews",
+   "group": "TW",
+   "abbr": "三立新闻",
+   "name": "三立新闻台",
+   "m3u": [
+    "三立新闻",
+    "三立新聞HD",
+    "三立新闻台"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_ftvfirst",
+   "group": "TW",
+   "abbr": "民视第一",
+   "name": "民视第一台",
+   "m3u": [
+    "民视第一",
+    "民視第一",
+    "民视第一台",
+    "民視第一台"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8"
     }
    ]
   },
@@ -2014,9 +2096,6 @@
     "CCTV-10科教"
    ],
    "sources": [
-    {
-     "url": "http://50.7.38.210:8072/cctv10hd/playlist.m3u8"
-    },
     {
      "url": "http://gmxw.7766.org:808/hls/28/index.m3u8"
     }

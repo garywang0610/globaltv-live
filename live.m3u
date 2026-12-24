@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-23 15:33 +0800  120 个频道
+# 全球电视直播 自动测活更新: 2026-12-24 14:41 +0800  125 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -60,14 +60,16 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+#EXTINF:-1 tvg-id="hk_viutvsix" group-title="HK",viutvsix
+https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+#EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
 https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttv" group-title="TW",台视
 http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 #EXTINF:-1 tvg-id="tw_ftvnews" group-title="TW",民视新闻台
 https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
-https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
 #EXTINF:-1 tvg-id="tw_tvbsasia" group-title="TW",TVBS
 http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 tvg-id="tw_ebcsuper" group-title="TW",東森超視HD |ua=Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 |ref=http://38.64.72.148/
@@ -178,6 +180,12 @@ http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=1153412748
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
 #EXTINF:-1 tvg-id="tw_ftvnews2" group-title="TW",非凡新聞台
 https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="tw_jtmovie" group-title="TW",靖天電影
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+#EXTINF:-1 tvg-id="tw_setnews" group-title="TW",三立新闻台
+https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="tw_ftvfirst" group-title="TW",民視第一台
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
@@ -298,8 +306,6 @@ http://gmxw.7766.org:808/hls/96/index.m3u8
 http://50.7.38.210:8072/cctv9hd/playlist.m3u8
 #EXTINF:-1 tvg-id="cctv9" group-title="CCTV",CCTV-9纪录
 http://gmxw.7766.org:808/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="cctv10" group-title="CCTV",CCTV-10科教
-http://50.7.38.210:8072/cctv10hd/playlist.m3u8
 #EXTINF:-1 tvg-id="cctv10" group-title="CCTV",CCTV-10科教
 http://gmxw.7766.org:808/hls/28/index.m3u8
 #EXTINF:-1 tvg-id="cctv11" group-title="CCTV",CCTV-11戏曲

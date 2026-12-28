@@ -1,15 +1,738 @@
 {
  "updated": "2026-12-28",
- "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
+ "note": "待补源/补强频道：①原无有效源的频道（如中视菁采台）；②只有严重卡顿或失效线路的弱台（weak=true，源列表带 weak 标记，当前 42 个）。每日 06:00 与 18:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后照 top-level require_stable 再做 20 秒播放测稳（stall_test 判定 流畅/轻微卡顿）才写入；已有频道的弱线保留为备用，稳定新线排第一，每台≤3 条；全部来源需经实测，不得凭记忆写入。",
+ "require_stable": true,
+ "stable_sec": 20,
+ "stable_workers": 3,
  "feeds": [
   "https://iptv-org.github.io/iptv/countries/hk.m3u",
+  "https://iptv-org.github.io/iptv/countries/tw.m3u",
+  "https://iptv-org.github.io/iptv/countries/jp.m3u",
+  "https://iptv-org.github.io/iptv/countries/kr.m3u",
+  "https://iptv-org.github.io/iptv/countries/cn.m3u",
+  "https://iptv-org.github.io/iptv/countries/us.m3u",
   "https://iptv-org.github.io/iptv/languages/zho.m3u",
-  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u",
-  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-  "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u",
+  "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/hk.m3u",
+  "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/tw.m3u",
+  "https://cdn.jsdelivr.net/gh/yy-niuma/live-tv@main/output/hk_merged.m3u",
+  "https://cdn.jsdelivr.net/gh/yy-niuma/live-tv@main/output/all_merged.m3u",
+  "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+  "https://cdn.jsdelivr.net/gh/TAO-2026-beep/iptv-hub@main/live.m3u",
   "https://hrtv.118138.xyz/tv.m3u"
  ],
  "channels": [
+  {
+   "id": "hk_rthk33",
+   "group": "HK",
+   "abbr": "港台33",
+   "name": "港台电视33",
+   "keywords": [
+    "hk_rthk33",
+    "港台电视33",
+    "港台33"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "hk_rthk34",
+   "group": "HK",
+   "abbr": "港台34",
+   "name": "港台电视34",
+   "keywords": [
+    "hk_rthk34",
+    "港台电视34",
+    "港台34"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "hk_phoenix_cn",
+   "group": "HK",
+   "abbr": "凤凰中文",
+   "name": "凤凰卫视中文台",
+   "m3u": [
+    "鳯凰衛視中文",
+    "凤凰中文",
+    "凤凰卫视中文台"
+   ],
+   "keywords": [
+    "hk_phoenix_cn",
+    "凤凰卫视中文台",
+    "凤凰中文",
+    "鳯凰衛視中文"
+   ],
+   "candidates": [
+    "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "hk_phoenix_info",
+   "group": "HK",
+   "abbr": "凤凰资讯",
+   "name": "凤凰卫视资讯台",
+   "m3u": [
+    "鳯凰衛視資訊",
+    "鳳凰資訊台",
+    "香港-凤凰资讯台",
+    "凤凰资讯"
+   ],
+   "keywords": [
+    "hk_phoenix_info",
+    "凤凰卫视资讯台",
+    "凤凰资讯",
+    "鳯凰衛視資訊",
+    "鳳凰資訊台",
+    "香港-凤凰资讯台"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "hk_phoenix_hk",
+   "group": "HK",
+   "abbr": "凤凰香港",
+   "name": "凤凰卫视香港台",
+   "m3u": [
+    "凤凰香港"
+   ],
+   "keywords": [
+    "hk_phoenix_hk",
+    "凤凰卫视香港台",
+    "凤凰香港"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "hk_viutvsix",
+   "group": "HK",
+   "abbr": "ViuTVsix",
+   "name": "ViuTVsix",
+   "m3u": [
+    "ViuTVsix",
+    "ViuTV6",
+    "ViuTV six",
+    "viutvsix"
+   ],
+   "keywords": [
+    "hk_viutvsix",
+    "ViuTVsix",
+    "ViuTV6",
+    "ViuTV six"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_ttvnews",
+   "group": "TW",
+   "abbr": "台视新闻",
+   "name": "台视新闻台",
+   "m3u": [
+    "台視新聞HD",
+    "台视新闻",
+    "台视新闻 HD"
+   ],
+   "keywords": [
+    "tw_ttvnews",
+    "台视新闻台",
+    "台视新闻",
+    "台視新聞HD",
+    "台视新闻 HD"
+   ],
+   "candidates": [
+    "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
+    "http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8",
+    "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "tw_titv",
+   "group": "TW",
+   "abbr": "原住民",
+   "name": "原住民族电视",
+   "m3u": [
+    "原住民族電視"
+   ],
+   "keywords": [
+    "tw_titv",
+    "原住民族电视",
+    "原住民",
+    "原住民族電視"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_vlmovie",
+   "group": "TW",
+   "abbr": "纬来电影",
+   "name": "纬来电影台",
+   "m3u": [
+    "緯來電影HD",
+    "纬来电影",
+    "纬来电影台"
+   ],
+   "keywords": [
+    "tw_vlmovie",
+    "纬来电影台",
+    "纬来电影",
+    "緯來電影HD"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_celestialc",
+   "group": "TW",
+   "abbr": "天映经典",
+   "name": "天映经典台",
+   "m3u": [
+    "天映经典",
+    "天映经典台"
+   ],
+   "keywords": [
+    "tw_celestialc",
+    "天映经典台",
+    "天映经典"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_hollywood",
+   "group": "TW",
+   "abbr": "好莱坞",
+   "name": "好莱坞电影台",
+   "m3u": [
+    "好萊塢電影HD"
+   ],
+   "keywords": [
+    "tw_hollywood",
+    "好莱坞电影台",
+    "好莱坞",
+    "好萊塢電影HD"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_vlyule",
+   "group": "TW",
+   "abbr": "纬来育乐",
+   "name": "纬来育乐台",
+   "m3u": [
+    "緯來育樂HD",
+    "纬来育乐",
+    "纬来育乐台"
+   ],
+   "keywords": [
+    "tw_vlyule",
+    "纬来育乐台",
+    "纬来育乐",
+    "緯來育樂HD"
+   ],
+   "candidates": [
+    "http://50.7.38.210:8072/videolandmax/playlist.m3u8",
+    "http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d"
+   ],
+   "weak": true
+  },
+  {
+   "id": "tw_vlzonghe",
+   "group": "TW",
+   "abbr": "纬来综合",
+   "name": "纬来综合台",
+   "m3u": [
+    "緯來綜合HD",
+    "纬来综合",
+    "纬来综合台"
+   ],
+   "keywords": [
+    "tw_vlzonghe",
+    "纬来综合台",
+    "纬来综合",
+    "緯來綜合HD"
+   ],
+   "candidates": [
+    "http://50.7.38.210:8072/videolandzonghe/playlist.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "tw_ctizonghe",
+   "group": "TW",
+   "abbr": "中天综合",
+   "name": "中天综合台",
+   "m3u": [
+    "中天綜合HD",
+    "中天综合",
+    "中天综合台"
+   ],
+   "keywords": [
+    "tw_ctizonghe",
+    "中天综合台",
+    "中天综合",
+    "中天綜合HD"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_settw",
+   "group": "TW",
+   "abbr": "三立台湾",
+   "name": "三立台湾台",
+   "m3u": [
+    "三立台灣HD",
+    "三立台湾台",
+    "三立台湾"
+   ],
+   "keywords": [
+    "tw_settw",
+    "三立台湾台",
+    "三立台湾",
+    "三立台灣HD"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_ebczonghe",
+   "group": "TW",
+   "abbr": "东森综合",
+   "name": "东森综合台",
+   "m3u": [
+    "东森综合",
+    "東森綜合HD",
+    "东森综合台"
+   ],
+   "keywords": [
+    "tw_ebczonghe",
+    "东森综合台",
+    "东森综合",
+    "東森綜合HD"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "tw_ebcdrama",
+   "group": "TW",
+   "abbr": "东森戏剧",
+   "name": "东森戏剧台",
+   "m3u": [
+    "東森戲劇HD",
+    "东森戏剧"
+   ],
+   "keywords": [
+    "tw_ebcdrama",
+    "东森戏剧台",
+    "东森戏剧",
+    "東森戲劇HD"
+   ],
+   "candidates": [
+    "http://50.7.38.210:8072/ettvdrama/playlist.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "tw_jet",
+   "group": "TW",
+   "abbr": "JET",
+   "name": "JET 综合台",
+   "m3u": [
+    "JET綜合HD"
+   ],
+   "keywords": [
+    "tw_jet",
+    "JET 综合台",
+    "JET綜合HD"
+   ],
+   "candidates": [
+    "http://50.7.38.210:8072/jet/playlist.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "tw_ftvfirst",
+   "group": "TW",
+   "abbr": "民视第一",
+   "name": "民视第一台",
+   "m3u": [
+    "民视第一",
+    "民視第一"
+   ],
+   "keywords": [
+    "tw_ftvfirst",
+    "民视第一台",
+    "民视第一",
+    "民視第一"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_ntv",
+   "group": "JP",
+   "abbr": "日本テレビ",
+   "name": "日本电视台",
+   "m3u": [
+    "日本电视台",
+    "日テレ",
+    "日本テレビ",
+    "NTV",
+    "日本电视"
+   ],
+   "keywords": [
+    "jp_ntv",
+    "日本电视台",
+    "日本テレビ",
+    "日テレ",
+    "日本电视"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_tvasahi",
+   "group": "JP",
+   "abbr": "テレビ朝日",
+   "name": "朝日电视台",
+   "m3u": [
+    "朝日电视台",
+    "テレビ朝日",
+    "TV Asahi",
+    "TV朝日"
+   ],
+   "keywords": [
+    "jp_tvasahi",
+    "朝日电视台",
+    "テレビ朝日",
+    "TV Asahi",
+    "TV朝日"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_tbs",
+   "group": "JP",
+   "abbr": "TBS",
+   "name": "TBS 电视台",
+   "m3u": [
+    "TBS",
+    "TBS电视台",
+    "TBSテレビ",
+    "东京放送"
+   ],
+   "keywords": [
+    "jp_tbs",
+    "TBS 电视台",
+    "TBS电视台",
+    "TBSテレビ",
+    "东京放送"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_fuji",
+   "group": "JP",
+   "abbr": "フジテレビ",
+   "name": "富士电视台",
+   "m3u": [
+    "富士电视台",
+    "フジテレビ",
+    "Fuji TV",
+    "富士台"
+   ],
+   "keywords": [
+    "jp_fuji",
+    "富士电视台",
+    "フジテレビ",
+    "Fuji TV",
+    "富士台"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_tvtokyo",
+   "group": "JP",
+   "abbr": "テレビ東京",
+   "name": "东京电视台",
+   "m3u": [
+    "东京电视台",
+    "テレビ東京",
+    "TV Tokyo",
+    "东京台"
+   ],
+   "keywords": [
+    "jp_tvtokyo",
+    "东京电视台",
+    "テレビ東京",
+    "TV Tokyo",
+    "东京台"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_ntvnews",
+   "group": "JP",
+   "abbr": "日テレNEWS",
+   "name": "日视 NEWS",
+   "m3u": [
+    "日视NEWS",
+    "日テレNEWS",
+    "日テレNEWS24",
+    "NTV NEWS",
+    "日本电视台新闻"
+   ],
+   "keywords": [
+    "jp_ntvnews",
+    "日视 NEWS",
+    "日テレNEWS",
+    "日视NEWS",
+    "日テレNEWS24",
+    "NTV NEWS",
+    "日本电视台新闻"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "jp_mbsnews",
+   "group": "JP",
+   "abbr": "MBS NEWS",
+   "name": "MBS 新闻",
+   "m3u": [
+    "MBS新闻",
+    "MBS NEWS",
+    "毎日放送",
+    "MBS"
+   ],
+   "keywords": [
+    "jp_mbsnews",
+    "MBS 新闻",
+    "MBS NEWS",
+    "MBS新闻",
+    "毎日放送"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "kr_sbs",
+   "group": "KR",
+   "abbr": "SBS",
+   "name": "SBS 韩国",
+   "m3u": [
+    "SBS",
+    "SBS韩国",
+    "SBS Korea",
+    "首尔放送"
+   ],
+   "keywords": [
+    "kr_sbs",
+    "SBS 韩国",
+    "SBS韩国",
+    "SBS Korea",
+    "首尔放送"
+   ],
+   "candidates": [
+    "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8"
+   ],
+   "weak": true
+  },
+  {
+   "id": "kr_tvchosun2",
+   "group": "KR",
+   "abbr": "TV조선2",
+   "name": "TV 朝鲜 2",
+   "m3u": [
+    "TV朝鲜2",
+    "TV Chosun 2",
+    "TV조선2"
+   ],
+   "keywords": [
+    "kr_tvchosun2",
+    "TV 朝鲜 2",
+    "TV朝鲜2",
+    "TV Chosun 2",
+    "TV조선2"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_abcnews_au",
+   "group": "NEWS",
+   "abbr": "ABC AU",
+   "name": "ABC News（澳大利亚）",
+   "keywords": [
+    "n_abcnews_au",
+    "ABC News（澳大利亚）"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_scripps",
+   "group": "NEWS",
+   "abbr": "Scripps",
+   "name": "Scripps News（美国）",
+   "keywords": [
+    "n_scripps",
+    "Scripps News（美国）",
+    "Scripps News",
+    "Scripps"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_livenowfox",
+   "group": "NEWS",
+   "abbr": "LiveNOW",
+   "name": "LiveNOW from FOX（美国）",
+   "keywords": [
+    "n_livenowfox",
+    "LiveNOW from FOX（美国）",
+    "LiveNOW from FOX",
+    "LiveNOW"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_africanews_en",
+   "group": "NEWS",
+   "abbr": "Africa",
+   "name": "Africanews English（非洲）",
+   "keywords": [
+    "n_africanews_en",
+    "Africanews English（非洲）",
+    "Africanews English"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_alarabiya_en",
+   "group": "NEWS",
+   "abbr": "Arabiya",
+   "name": "Al Arabiya English（阿拉伯电视台）",
+   "keywords": [
+    "n_alarabiya_en",
+    "Al Arabiya English（阿拉伯电视台）",
+    "Al Arabiya English"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_skynewsarabia",
+   "group": "NEWS",
+   "abbr": "Sky AR",
+   "name": "Sky News Arabia（阿拉伯天空新闻）",
+   "keywords": [
+    "n_skynewsarabia",
+    "Sky News Arabia（阿拉伯天空新闻）",
+    "Sky News Arabia",
+    "Sky AR"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_welt",
+   "group": "NEWS",
+   "abbr": "WELT",
+   "name": "WELT（德国）",
+   "keywords": [
+    "n_welt",
+    "WELT（德国）",
+    "WELT"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_i24_en",
+   "group": "NEWS",
+   "abbr": "i24",
+   "name": "i24NEWS English（以色列）",
+   "keywords": [
+    "n_i24_en",
+    "i24NEWS English（以色列）",
+    "i24NEWS English"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "n_ndtv",
+   "group": "NEWS",
+   "abbr": "NDTV",
+   "name": "NDTV 24x7（印度）",
+   "keywords": [
+    "n_ndtv",
+    "NDTV 24x7（印度）",
+    "NDTV 24x7"
+   ],
+   "candidates": [],
+   "weak": true
+  },
+  {
+   "id": "mz_zonghe",
+   "group": "MZ",
+   "abbr": "梅州综合",
+   "name": "梅州综合",
+   "m3u": [
+    "梅州综合",
+    "梅州综合频道",
+    "梅州电视台综合频道",
+    "梅州一套"
+   ],
+   "keywords": [
+    "mz_zonghe",
+    "梅州综合",
+    "梅州综合频道",
+    "梅州电视台综合频道",
+    "梅州一套"
+   ],
+   "candidates": [
+    "https://livepull.hellohakka.cn/live/ch_zonghe.m3u8?t=1"
+   ],
+   "weak": true
+  },
+  {
+   "id": "mz_kejiashenghuo",
+   "group": "MZ",
+   "abbr": "客家生活",
+   "name": "梅州客家生活",
+   "m3u": [
+    "梅州客家生活",
+    "客家生活",
+    "梅州客家生活频道",
+    "梅州二套"
+   ],
+   "keywords": [
+    "mz_kejiashenghuo",
+    "梅州客家生活",
+    "客家生活",
+    "梅州客家生活频道",
+    "梅州二套"
+   ],
+   "candidates": [],
+   "weak": true
+  },
   {
    "id": "tw_ctvjingcai",
    "group": "TW",

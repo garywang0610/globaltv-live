@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-25 12:06 +0800  125 个频道
+# 全球电视直播 自动测活更新: 2026-12-28 11:14 +0800  126 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -56,8 +56,6 @@ http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 #EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
-#EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 #EXTINF:-1 tvg-id="hk_viutvsix" group-title="HK",viutvsix
@@ -186,6 +184,8 @@ https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ftvfirst" group-title="TW",民視第一台
 https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-id="tw_ctsnews" group-title="TW",华视新闻资讯台
+https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld

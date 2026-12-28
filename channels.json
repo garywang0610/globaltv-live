@@ -1,6 +1,6 @@
 {
- "version": 19,
- "updated": "2026-12-25",
+ "version": 20,
+ "updated": "2026-12-28",
  "channels": [
   {
    "id": "hk_jade",
@@ -326,10 +326,6 @@
    "sources": [
     {
      "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
-     "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
    ]
   },
@@ -1243,6 +1239,23 @@
    "sources": [
     {
      "url": "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8"
+    }
+   ]
+  },
+  {
+   "id": "tw_ctsnews",
+   "group": "TW",
+   "abbr": "华视新闻",
+   "name": "华视新闻资讯台",
+   "m3u": [
+    "华视新闻资讯",
+    "華視新聞資訊HD",
+    "华视新闻",
+    "华视新闻资讯台"
+   ],
+   "sources": [
+    {
+     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8"
     }
    ]
   },

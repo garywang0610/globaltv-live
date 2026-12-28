@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "note": "无有效源、待自动补源的频道。每日 05:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后自动写回 channels_v4_base.json 与 sources_final.json，并重建 channels.json；全部来源需经实测，不得凭记忆写入。",
  "feeds": [
   "https://iptv-org.github.io/iptv/countries/hk.m3u",
@@ -10,27 +10,6 @@
   "https://hrtv.118138.xyz/tv.m3u"
  ],
  "channels": [
-  {
-   "id": "tw_ctsnews",
-   "group": "TW",
-   "abbr": "华视新闻",
-   "name": "华视新闻资讯台",
-   "m3u": [
-    "华视新闻资讯",
-    "華視新聞資訊HD",
-    "华视新闻"
-   ],
-   "keywords": [
-    "tw_ctsnews",
-    "华视新闻资讯台",
-    "华视新闻",
-    "华视新闻资讯",
-    "華視新聞資訊hd"
-   ],
-   "candidates": [
-    "https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL"
-   ]
-  },
   {
    "id": "tw_ctvjingcai",
    "group": "TW",

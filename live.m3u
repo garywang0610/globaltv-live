@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-28 16:06 +0800  126 个频道
+# 全球电视直播 自动测活更新: 2026-12-29 11:38 +0800  126 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -67,6 +67,8 @@ https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
 #EXTINF:-1 tvg-id="hk_tvbent" group-title="HK",TVB娱闻
 https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
 #EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 tvg-id="tw_ttvnews" group-title="TW",台视新闻台
 https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ttv" group-title="TW",台视
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
@@ -106,6 +108,8 @@ https://cdn3.indevs.in/stream/live/typd/
 http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-id="tw_lstime" group-title="TW",龙祥时代
 https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+#EXTINF:-1 tvg-id="tw_vlyule" group-title="TW",纬来育乐台
+http://50.7.38.210:8072/videolandmax/playlist.m3u8
 #EXTINF:-1 tvg-id="tw_vlyule" group-title="TW",纬来育乐台
 https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
 #EXTINF:-1 tvg-id="tw_vlzonghe" group-title="TW",纬来综合台
@@ -222,7 +226,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rak
 http://50.7.38.210:8072/sbs/playlist.m3u8
 #EXTINF:-1 tvg-id="kr_tvchosun" group-title="KR",TV 朝鲜 |ref=http://broadcast.tvchosun.com/onair/on.cstv
 http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
-#EXTINF:-1 tvg-id="kr_tvchosun2" group-title="KR",TV 朝鲜 2 |ref=http://broadcast.tvchosun.com/onair/on2.cstv
+#EXTINF:-1 tvg-id="kr_tvchosun2" group-title="KR",TV 朝鲜 2
 http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 tvg-id="kr_kctv" group-title="KR",KCTV 济州
 http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
@@ -326,8 +330,6 @@ http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 #EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-#EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
-http://gmxw.7766.org:808/hls/94/index.m3u8
 #EXTINF:-1 tvg-id="cctv7" group-title="CCTV",CCTV-7国防军事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="cctv8" group-title="CCTV",CCTV-8电视剧

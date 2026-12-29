@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "待补源/补强频道：①原无有效源的频道（如中视菁采台）；②只有严重卡顿或失效线路的弱台（weak=true，源列表带 weak 标记，当前 42 个）。每日 06:00 与 18:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后照 top-level require_stable 再做 20 秒播放测稳（stall_test 判定 流畅/轻微卡顿）才写入；已有频道的弱线保留为备用，稳定新线排第一，每台≤3 条；全部来源需经实测，不得凭记忆写入。",
  "require_stable": true,
  "stable_sec": 20,
@@ -127,30 +127,6 @@
    "weak": true
   },
   {
-   "id": "tw_ttvnews",
-   "group": "TW",
-   "abbr": "台视新闻",
-   "name": "台视新闻台",
-   "m3u": [
-    "台視新聞HD",
-    "台视新闻",
-    "台视新闻 HD"
-   ],
-   "keywords": [
-    "tw_ttvnews",
-    "台视新闻台",
-    "台视新闻",
-    "台視新聞HD",
-    "台视新闻 HD"
-   ],
-   "candidates": [
-    "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
-    "http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8",
-    "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8"
-   ],
-   "weak": true
-  },
-  {
    "id": "tw_titv",
    "group": "TW",
    "abbr": "原住民",
@@ -218,28 +194,6 @@
     "好萊塢電影HD"
    ],
    "candidates": [],
-   "weak": true
-  },
-  {
-   "id": "tw_vlyule",
-   "group": "TW",
-   "abbr": "纬来育乐",
-   "name": "纬来育乐台",
-   "m3u": [
-    "緯來育樂HD",
-    "纬来育乐",
-    "纬来育乐台"
-   ],
-   "keywords": [
-    "tw_vlyule",
-    "纬来育乐台",
-    "纬来育乐",
-    "緯來育樂HD"
-   ],
-   "candidates": [
-    "http://50.7.38.210:8072/videolandmax/playlist.m3u8",
-    "http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=c5825b23ddcf4e11b350a343e614e69d"
-   ],
    "weak": true
   },
   {
@@ -548,26 +502,6 @@
    "candidates": [
     "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8"
    ],
-   "weak": true
-  },
-  {
-   "id": "kr_tvchosun2",
-   "group": "KR",
-   "abbr": "TV조선2",
-   "name": "TV 朝鲜 2",
-   "m3u": [
-    "TV朝鲜2",
-    "TV Chosun 2",
-    "TV조선2"
-   ],
-   "keywords": [
-    "kr_tvchosun2",
-    "TV 朝鲜 2",
-    "TV朝鲜2",
-    "TV Chosun 2",
-    "TV조선2"
-   ],
-   "candidates": [],
    "weak": true
   },
   {

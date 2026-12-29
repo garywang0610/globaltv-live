@@ -1,6 +1,6 @@
 {
- "version": 21,
- "updated": "2026-12-28",
+ "version": 22,
+ "updated": "2026-12-29",
  "channels": [
   {
    "id": "hk_jade",
@@ -400,6 +400,9 @@
    ],
    "sources": [
     {
+     "url": "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8"
+    },
+    {
      "url": "https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8"
     }
    ]
@@ -677,6 +680,9 @@
     "纬来育乐台"
    ],
    "sources": [
+    {
+     "url": "http://50.7.38.210:8072/videolandmax/playlist.m3u8"
+    },
     {
      "url": "https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8"
     }
@@ -1482,8 +1488,7 @@
    ],
    "sources": [
     {
-     "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
-     "ref": "http://broadcast.tvchosun.com/onair/on2.cstv"
+     "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8"
     }
    ]
   },
@@ -2083,9 +2088,6 @@
    "sources": [
     {
      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
-    },
-    {
-     "url": "http://gmxw.7766.org:808/hls/94/index.m3u8"
     }
    ]
   },

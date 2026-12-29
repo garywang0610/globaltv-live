@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-29 11:38 +0800  126 个频道
+# 全球电视直播 自动测活更新: 2026-12-29 11:40 +0800  126 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -330,6 +330,8 @@ http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 #EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 tvg-id="cctv6" group-title="CCTV",CCTV-6电影
+http://gmxw.7766.org:808/hls/94/index.m3u8
 #EXTINF:-1 tvg-id="cctv7" group-title="CCTV",CCTV-7国防军事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="cctv8" group-title="CCTV",CCTV-8电视剧

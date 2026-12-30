@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "note": "待补源/补强频道：①原无有效源的频道（如中视菁采台）；②只有严重卡顿或失效线路的弱台（weak=true，源列表带 weak 标记，当前 42 个）。每日 06:00 与 18:00 巡检任务运行 data/auto_add.py：在公开源列表与候选池中搜索匹配线路，直连测活通过（pcheck ok=true）后照 top-level require_stable 再做 20 秒播放测稳（stall_test 判定 流畅/轻微卡顿）才写入；已有频道的弱线保留为备用，稳定新线排第一，每台≤3 条；全部来源需经实测，不得凭记忆写入。",
  "require_stable": true,
  "stable_sec": 20,
@@ -272,26 +272,6 @@
     "東森綜合HD"
    ],
    "candidates": [],
-   "weak": true
-  },
-  {
-   "id": "tw_ebcdrama",
-   "group": "TW",
-   "abbr": "东森戏剧",
-   "name": "东森戏剧台",
-   "m3u": [
-    "東森戲劇HD",
-    "东森戏剧"
-   ],
-   "keywords": [
-    "tw_ebcdrama",
-    "东森戏剧台",
-    "东森戏剧",
-    "東森戲劇HD"
-   ],
-   "candidates": [
-    "http://50.7.38.210:8072/ettvdrama/playlist.m3u8"
-   ],
    "weak": true
   },
   {

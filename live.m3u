@@ -1,5 +1,5 @@
 #EXTM3U
-# 全球电视直播 自动测活更新: 2026-12-29 11:46 +0800  126 个频道
+# 全球电视直播 自动测活更新: 2026-12-30 10:57 +0800  126 个频道
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
 http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="hk_jade" group-title="HK",翡翠
@@ -59,8 +59,6 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 #EXTINF:-1 tvg-id="hk_phoenix_hk" group-title="HK",凤凰卫视香港台
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 #EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
-https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
-#EXTINF:-1 tvg-id="hk_hoy76" group-title="HK",HOY TV 76
 https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 #EXTINF:-1 tvg-id="hk_viutvsix" group-title="HK",viutvsix
 https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
@@ -116,8 +114,6 @@ https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻
 http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
-#EXTINF:-1 tvg-id="tw_ctinews" group-title="TW",中天新闻
-https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_settw" group-title="TW",三立台湾
 https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="tw_setcity" group-title="TW",三立都会
@@ -161,13 +157,9 @@ https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_cts" group-title="TW",华视
 https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
-https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
-#EXTINF:-1 tvg-id="tw_ctv" group-title="TW",中視
 http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
 http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
-#EXTINF:-1 tvg-id="tw_ctvnews" group-title="TW",中视新闻台
-https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="tw_ftv" group-title="TW",民视
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 #EXTINF:-1 tvg-id="tw_ftvvariety" group-title="TW",民视综艺 |ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -187,8 +179,6 @@ http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mcd0148723081a&ct=1153412748
 #EXTINF:-1 tvg-id="tw_jet" group-title="TW",JET
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
 #EXTINF:-1 tvg-id="tw_ftvnews2" group-title="TW",非凡新聞台
-https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
-#EXTINF:-1 tvg-id="tw_ftvnews2" group-title="TW",非凡新聞台
 http://167.88.62.43:64018/0.ts
 #EXTINF:-1 tvg-id="tw_jtmovie" group-title="TW",靖天電影
 https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
@@ -198,8 +188,6 @@ https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
 #EXTINF:-1 tvg-id="tw_ctsnews" group-title="TW",华视新闻资讯台
 http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
-#EXTINF:-1 tvg-id="tw_ctsnews" group-title="TW",华视新闻资讯台
-https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
 https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-id="jp_nhkworld" group-title="JP",NHKWorld
@@ -274,8 +262,6 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 #EXTINF:-1 tvg-id="n_arirang" group-title="NEWS",Arirang
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-#EXTINF:-1 tvg-id="n_trtworld" group-title="NEWS",TRT
-https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-id="n_trtworld" group-title="NEWS",TRT
 https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="n_welt" group-title="NEWS",WELT

@@ -1,6 +1,6 @@
 {
- "version": 24,
- "updated": "2026-12-29",
+ "version": 25,
+ "updated": "2026-12-30",
  "channels": [
   {
    "id": "hk_jade",
@@ -344,9 +344,6 @@
     "HOY TV 76"
    ],
    "sources": [
-    {
-     "url": "https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8"
-    },
     {
      "url": "https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8"
     }
@@ -743,9 +740,6 @@
    "sources": [
     {
      "url": "http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8"
     }
    ]
   },
@@ -1019,9 +1013,6 @@
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8"
-    },
-    {
      "url": "http://167.88.62.43:64009/0.ts"
     }
    ]
@@ -1039,9 +1030,6 @@
    "sources": [
     {
      "url": "http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8"
     }
    ]
   },
@@ -1204,9 +1192,6 @@
    ],
    "sources": [
     {
-     "url": "https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8"
-    },
-    {
      "url": "http://167.88.62.43:64018/0.ts"
     }
    ]
@@ -1275,9 +1260,6 @@
    "sources": [
     {
      "url": "http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true"
-    },
-    {
-     "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8"
     }
    ]
   },
@@ -1802,9 +1784,6 @@
     "TRT"
    ],
    "sources": [
-    {
-     "url": "https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8"
-    },
     {
      "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
     }
